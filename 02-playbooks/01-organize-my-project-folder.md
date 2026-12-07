@@ -1,4 +1,4 @@
-# Playbook 01: Organise My Project Folder
+# Playbook 01: Organize My Project Folder
 
 **Purpose:** Turn an untidy pile of pre-screened meeting notes, spreadsheets, and exports inside `00-drop-files-here/` into a clean, predictable folder index without losing or silently altering any original document.
 

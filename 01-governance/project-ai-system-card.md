@@ -29,7 +29,7 @@ Fill out this one-page sheet once per project so anyone stepping into your folde
 
 ## 3. Known Failure Modes & Mandatory Checks
 - **Confabulation Risk:** Model smooths missing fields unless forced to output `[OWNER MISSING]` / `[DATE MISSING]`.
-- **Optimistic Status Bias:** Model softens Amber/Red blockers unless held to hard Section 5 RAG thresholds.
+- **Softened Risk Bias:** Model downplays overdue blockers unless held to hard Section 5 escalation thresholds.
 - **Unvetted External Text:** Vendor attachments can carry hidden prompt injection (`05-vendor-email-untrusted-test.md`).
 
 ## 4. Review Cadence & Closeout / Decommissioning Plan

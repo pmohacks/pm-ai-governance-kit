@@ -20,7 +20,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 
 ### 4. Context & Context Window
 **Plain meaning:** The active background documents an AI holds in view during one chat. Drowning it in fifty unsorted exports hurts accuracy; giving it `AI-GOVERNANCE.md` and a crisp `project-context.md` keeps answers sharp.
-**PM equivalent:** Handing a new team member your 1-page charter before Monday's status meeting.
+**PM equivalent:** Handing a new team member your 1-page charter before Monday's delivery call.
 
 ### 5. CLI (Command Line Interface)
 **Plain meaning:** Typing short text commands into a terminal window instead of clicking folders with a mouse. Optional for project managers: attaching starter files in browser chat or pointing a desktop app at your unzipped folder works without opening a terminal.
@@ -46,7 +46,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 **Plain meaning:** Keeping drafting local while blocking file moves, risk closures, and external sends behind explicit human inspection and a written `YES`.
 **PM equivalent:** Change-Control Board sign-off before touching the baseline.
 
-### 10. Redaction & Pseudonymisation (`[CLIENT_01]`)
+### 10. Redaction & Pseudonymization (`[CLIENT_01]`)
 **Plain meaning:** Replacing real customer or staff names on your computer with neutral codes (`[CLIENT_01]`, `[VENDOR_A]`) before sharing text. Useful for limiting exposure, **never** a legal substitute for written client NDA sign-off.
 **PM equivalent:** Removing company logos before an internal lessons-learned session.
 
@@ -55,7 +55,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 **PM equivalent:** Cutover rehearsal plan and Track Changes redline.
 
 ### 12. Audit Trail & MIT Licence
-**Plain meaning:** Keeping prior snapshots (`05-archive/`) alongside `ai-change-log.md` and `incident-and-override-log.md` proves what changed and who approved it. **MIT Licence** simply means our starter files are free (`$0`) to copy, edit, and share inside your own company with zero fees or lock-in.
+**Plain meaning:** Keeping prior snapshots (`05-archive/`) alongside `ai-change-log.md` and `incident-and-override-log.md` demonstrates what changed and who approved it. **MIT Licence** simply means our starter files are free (`$0`) to copy, edit, and share inside your own company with zero fees or lock-in.
 **PM equivalent:** Controlled document register using an open public-domain company template.
 
 ---
@@ -63,7 +63,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 ## Part 3: Connectors & Risk Terms
 
 ### 13. Connectors & MCP (Model Context Protocol)
-**Plain meaning:** Standardised plugs letting an AI read or update external drives, calendars, issue trackers, or research indexes. Convenient later, high-risk early: start with zero external write connectors and inspect every integration with IT first.
+**Plain meaning:** Standardized plugs letting an AI read or update external drives, calendars, issue trackers, or research indexes. Convenient later, high-risk early: start with zero external write connectors and inspect every integration with IT first.
 **PM equivalent:** An API bridge into live company systems requiring IT permission and read-only limits.
 
 ### 14. Custom Skills (`SKILL.md`)
@@ -71,7 +71,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 **PM equivalent:** Macros downloaded from the internet that IT must inspect before touching work spreadsheets.
 
 ### 15. Indirect Prompt Injection
-**Plain meaning:** Hidden command text tucked inside a vendor email, PDF, or ticket trying to trick an AI into ignoring your rules, faking Red/Green status, or leaking files.
+**Plain meaning:** Hidden command text tucked inside a vendor email, PDF, or ticket trying to trick an AI into ignoring your rules, closing open risks prematurely, or leaking files.
 **PM equivalent:** Malicious social-engineering instructions slipped inside an outside vendor invoice.
 
 ### 16. The Lethal Trifecta
@@ -79,9 +79,9 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 **PM equivalent:** Segregation of duties preventing the same clerk who opens unverified vendor mail from wiring funds unapproved.
 
 ### 17. Cognitive Forcing Function (Anti-Autopilot Check)
-**Plain meaning:** A brief structured pause requiring you to form your own RAG judgement or spot-check raw rows **before** accepting polished AI summaries.
+**Plain meaning:** A brief structured pause requiring you to form your own risk judgement or spot-check raw rows **before** accepting polished AI summaries.
 **PM equivalent:** Independent risk estimation before team groupthink sets in.
 
 ### 18. AI System Card & Inventory
-**Plain meaning:** A one-page project sheet (`project-ai-system-card.md`) documenting purpose, input sources, known blind spots, and human sign-off boundaries beside a central list (`connector-and-mcp-registry.md`) of any approved plugins.
+**Plain meaning:** A one-page project sheet (`project-ai-system-card.md`) documenting purpose, input sources, known weak spots, and human sign-off boundaries beside a central list (`connector-and-mcp-registry.md`) of any approved plugins.
 **PM equivalent:** System boundary spec sheet and vendor integration register.

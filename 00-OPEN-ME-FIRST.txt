@@ -1,12 +1,13 @@
 START WITH THIS FILE (READ ME FIRST IN NOTEPAD OR TEXTEDIT)
 ================================================================
 
-Welcome to the PM AI Governance Starter Kit (v2.1).
+Welcome to the PM AI Governance Starter Kit (v2.2).
 Nothing here requires coding or terminal commands.
 
-You only touch TWO items on Day 1:
-  1. START-HERE.md  (or attach it in your work AI chat with AI-GOVERNANCE.md)
-  2. 03-projects/sample-project-warehouse-upgrade/  (100% fake practice files)
+You only use SEVEN STARTER FILES on Day 1:
+  1. START-HERE.md
+  2. AI-GOVERNANCE.md
+  3-7. The 5 practice files inside 03-projects/sample-project-warehouse-upgrade/ (100% fake data)
 
 HOW TO OPEN .md FILES ON WINDOWS OR MAC
 - Files ending in .md are plain text files.
@@ -20,9 +21,9 @@ BEFORE UPLOADING ANY REAL COMPANY FILE
 
 WHICH WAY ARE YOU RUNNING THIS?
 - MODE 1 (Corporate Browser AI Chat - Most PMs):
-  Attach START-HERE.md, AI-GOVERNANCE.md, and the sample Warehouse files in your approved work AI chat, then paste this exact Day-1 Prompt:
+  Attach those 7 starter files (START-HERE.md, AI-GOVERNANCE.md, and the 5 files in 03-projects/sample-project-warehouse-upgrade/) in your approved work AI chat, then paste this exact Day-1 Prompt:
 
-  Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run status and RAID check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
+  Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
 
 - MODE 2 (Desktop AI Folder App):
   Unzip this whole folder onto your computer, open your approved desktop AI tool strictly inside this single folder (never your whole hard drive), and paste the exact same Day-1 Prompt above.

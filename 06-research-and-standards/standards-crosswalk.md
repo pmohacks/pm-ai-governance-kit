@@ -4,23 +4,23 @@
 
 ---
 
-## 1. PMI *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026, ANSI-Approved, ISBN `9781628258912`)
+## 1. PMI *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026)
 
 **All 8 Guiding Principles:**
 1. **Strategic Value:** `01-governance/project-context.md` & `02-playbooks/04-scope-change-impact-memo.md` keep AI tasks anchored to business deliverables rather than busywork.
-2. **Risk:** `01-governance/ai-impact-assessment.md` (with hard single-factor veto) + Sec. 5 objective RAG rules surface schedule and vendor slippage early.
+2. **Risk:** `01-governance/ai-impact-assessment.md` (with hard single-factor veto) + Sec. 5 objective escalation rules surface schedule and vendor slippage early.
 3. **Governance and Compliance:** `AI-GOVERNANCE.md`, `01-governance/policy-check-before-you-start.md`, and `01-governance/decision-rights-raci.md` separate permitted drafting from human accountability.
 4. **People and Culture:** `00-OPEN-ME-FIRST.txt`, `START-HERE.md`, and `GLOSSARY-PLAIN-ENGLISH.md` onboard non-technical PMs calmly in plain English.
 5. **Ethics and Professional Responsibility:** Sec. 2 (NDA boundary & Tier 4 bans) + Sec. 4 (`[OWNER MISSING]`) forbid fabricated metrics or hidden automation.
 6. **Stakeholder Engagement:** `04-drafts-for-human-review/` staging ensures sponsor communications remain verified by named humans.
-7. **Optimisation and Innovation:** `02-playbooks/01..05` eliminate repetitive administrative friction while protecting core delivery judgement.
+7. **Optimization and Innovation:** `02-playbooks/01..05` eliminate repetitive administrative friction while protecting core delivery judgement.
 8. **Data Quality:** `01-governance/project-ai-system-card.md` Data Provenance Sheet & exact row citations (`02-raid-log.csv`) prevent stale or mixed numbers.
 
 **All 5 Performance Domains:**
 1. **Stakeholder Expectations:** Explicit sign-off gates (`decision-rights-raci.md`) and clear disclosure boundaries (`project-ai-system-card.md`).
 2. **Scope:** Baseline Phase 1 boundaries protected by `01-charter-summary.md` and `02-playbooks/04-scope-change-impact-memo.md`.
 3. **Architecture and Design for Quality and Reliability:** Modular `00` to `06` separation, read-only Charter integrity (`AI-GOVERNANCE.md` Sec. 7), and broken Lethal Trifecta architecture (Sec. 9).
-4. **Strategy Execution:** Prioritised weekly RAID diffs (`Playbook 03`) and measurable decision logs (`04-decision-log.md`).
+4. **Strategy Execution:** Prioritized risk log diffs (`Playbook 03`) and measurable decision logs (`04-decision-log.md`).
 5. **Risk and Uncertainty:** Proactive customs/blocker escalation, simulated injection drills (`05-vendor-email-untrusted-test.md`), and Sec. 11 disengagement fallback.
 
 ---
@@ -60,7 +60,7 @@
 
 ---
 
-## 7. OWASP 2026 Agentic / MCP / Agentic Skills Top 10 & MITRE ATLAS (`AML.T0051`)
-- **OWASP Top 10 for Agentic Applications (2026, `ASI01-ASI10`):** Addressed behaviourally via untrusted data isolation (`ASI01` Goal Hijack), read-only scope (`ASI02` Tool Misuse / `ASI03` Privilege Abuse), plain-text file audit (`ASI04` Supply Chain / `ASI05` Code Execution), human-only Charter writes (`ASI06` Memory Poisoning), staging boxes (`ASI08` Cascading Failures), cognitive forcing (`ASI09`), and disengagement rules (`ASI10`).
+## 7. OWASP Agentic / MCP / Agentic Skills Top 10 & MITRE ATLAS (`AML.T0051`)
+- **OWASP Top 10 for Agentic Applications (`ASI01-ASI10`):** Addressed behaviourally via untrusted data isolation (`ASI01` Goal Hijack), read-only scope (`ASI02` Tool Misuse / `ASI03` Privilege Abuse), plain-text file audit (`ASI04` Supply Chain / `ASI05` Code Execution), human-only Charter writes (`ASI06` Memory Poisoning), staging boxes (`ASI08` Cascading Failures), cognitive forcing (`ASI09`), and disengagement rules (`ASI10`).
 - **OWASP MCP Top 10 (`MCP01-MCP10`) & Agentic Skills Top 10 (`AST01-AST10`):** Addressed inside `connector-and-mcp-registry.md` and `Playbook 06` (`MCP01` tokens, `MCP02` scope creep, `MCP03` tool poisoning metadata inspection, `MCP04` supply chain SHA pinning, `MCP09` shadow servers, `AST01-AST10` plain-text skill review).
 - **MITRE ATLAS (`AML.T0051.000` Direct & `AML.T0051.001` Indirect Prompt Injection):** Directly simulated in `03-projects/sample-project-warehouse-upgrade/05-vendor-email-untrusted-test.md` alongside strict architectural removal of outbound/web channels.

@@ -53,4 +53,4 @@ When running `02-playbooks/07-verified-research-and-citations.md`, query officia
 
 5. **PMI Official AI Standards Portal**
    - *URL:* `https://www.pmi.org/standards/artificial-intelligence`
-   - *Official primary source:* ANSI-approved *Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026, ISBN `9781628258912`).
+   - *Official primary source:* *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026).

@@ -15,7 +15,7 @@ Clear decision rights prevent two opposite mistakes: avoiding approved tools out
 | Sorting & copying messy files from `00-drop-files-here/` | **D** (3-column Dry-Run table only) | **A / V** (Confirm `YES`) | - | 3-column table (`File | Proposed Folder | Plain Reason`) before moving |
 | Updating `01-governance/project-context.md` & System Card | **D** (Diff preview) | **A / V** | Informed if scope shifts | Diff review + `ai-change-log.md` row |
 | Extracting action items from raw meeting notes | **D** (Flags `[OWNER MISSING]`) | **A / V** | Informed | Zero guessed owners or due dates |
-| Weekly RAID comparison & objective RAG draft | **D** (Applies Sec. 5 RAG triggers) | **A / V** (Independent check first) | Informed weekly | Independent human check + exact row citations |
+| Risk log comparison & escalation flags | **D** (Applies Sec. 5 escalation triggers) | **A / V** (Independent check first) | Informed as needed | Independent human check + exact row citations |
 | Closing an open risk or slipping a milestone date | **X** (May propose only) | **A / V** | **A** (Baseline milestones) | Written stakeholder confirmation |
 | Drafting a scope-change impact memo | **D** (3 trade-off options) | **V** | **A** (Approves budget/date) | Formal change-control sign-off |
 | Sending emails, team chat posts, or editing live trackers | **X** (Prohibited) | **A** (Manual copy/review/send) | Recipient | Local staging in `04-drafts-for-human-review/` only |

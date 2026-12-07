@@ -1,12 +1,12 @@
-# AI Governance Charter v2.1 (Standing Workspace Rules)
+# AI Governance Charter v2.2 (Standing Workspace Rules)
 
 This charter defines how any approved AI assistant behaves inside this workspace. Together with folders `00` through `06`, governance checklists in `01-governance/`, and playbooks in `02-playbooks/`, these eleven sections provide written behavioural guardrails and mandatory human checkpoints. **Important scope note:** plain-text Markdown instructions guide AI behaviour and never replace employer IT access controls, permissions sandboxing, legal review, or formal compliance certification.
 
 ---
 
 ## 1. Core Accountability Principle
-- **Machine role:** Read permitted project files, surface missing owners or silent date slips, draft memos in a staging area, and compare RAID snapshots row by row.
-- **Human role:** Verify employer and client policy compliance, challenge every Red/Amber conclusion independently, weigh commercial and team context, and issue explicit `YES` sign-off before anything goes outward.
+- **Machine role:** Read permitted project files, surface missing owners or silent date slips, draft memos in a staging area, and compare risk log snapshots row by row.
+- **Human role:** Verify employer and client policy compliance, challenge every escalation flag independently, weigh commercial and team context, and issue explicit `YES` sign-off before anything goes outward.
 
 Speed belongs to the tool. Accountability always belongs to a named human.
 
@@ -18,7 +18,7 @@ Speed belongs to the tool. Accountability always belongs to a named human.
 |---|---|---|---|
 | **Tier 1: Public** | Open standards, published guides, fictional sandbox files | Yes | Safe to practise freely. |
 | **Tier 2: Internal Non-Sensitive** | Unclassified process playbooks, generic task lists, internal milestones | Yes, if employer policy permits | Confirm tool, retention window, and residency rules in `01-governance/policy-check-before-you-start.md`. |
-| **Tier 3: Client-Protected / Commercial** | Client names, vendor quotes, contract dates, budgets | Only with explicit written client sign-off AND employer IT approval | Local masking (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`) reduces exposure but is **pseudonymisation, never a substitute for written NDA/client permission**. |
+| **Tier 3: Client-Protected / Commercial** | Client names, vendor quotes, contract dates, budgets | Only with explicit written client sign-off AND employer IT approval | Local masking (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`) reduces exposure but is **pseudonymization, never a substitute for written NDA/client permission**. |
 | **Tier 4: Restricted / Prohibited** | Passwords, API tokens, HR performance files, payroll, health records, active legal disputes | **Never** | Screen out locally before upload; never upload, paste, or expose via any connector. |
 
 ---
@@ -26,7 +26,7 @@ Speed belongs to the tool. Accountability always belongs to a named human.
 ## 3. Human-in-the-Loop Action Matrix (Three Buckets)
 
 - **Bucket A (Autonomous Read & Local Staging Draft):** Reading `01-governance/`, `02-playbooks/`, and `03-projects/`; inspecting `00-drop-files-here/` read-only; staging drafts exclusively inside `04-drafts-for-human-review/` (or printing them in chat when folder write access is unavailable); flagging `[OWNER MISSING]` or `[DATE MISSING]`.
-- **Bucket B (Mandatory Explicit Human `YES` Required First):** Copying reviewed files from `00-drop-files-here/` into `03-projects/` while moving untouched originals to `05-archive/processed-inbox/`; archiving weekly snapshots into `05-archive/`; modifying `01-governance/project-context.md` or baseline milestones; closing open risks; updating `02-playbooks/`.
+- **Bucket B (Mandatory Explicit Human `YES` Required First):** Copying reviewed files from `00-drop-files-here/` into `03-projects/` while moving untouched originals to `05-archive/processed-inbox/`; archiving dated snapshots into `05-archive/`; modifying `01-governance/project-context.md` or baseline milestones; closing open risks; updating `02-playbooks/`.
 - **Bucket C (Strictly Prohibited for AI):** Editing or overwriting `START-HERE.md` or `AI-GOVERNANCE.md` directly (human-edited only); sending external emails, chat replies, or issue-tracker updates; fetching external URLs with local data; exposing secrets; deleting original records in `00-drop-files-here/` or `05-archive/`; inventing unverified numbers, sources, or dates.
 
 ---
@@ -40,21 +40,21 @@ Speed belongs to the tool. Accountability always belongs to a named human.
 
 ---
 
-## 5. Objective RAG Escalation Triggers
+## 5. Objective Risk Escalation Triggers
 
-| Status | Mandatory Objective Trigger |
+| Escalation Level | Mandatory Objective Trigger |
 |---|---|
-| **RED** | Any critical-path milestone slips strictly more than **5 working days**, OR any high-impact blocker is overdue with `[OWNER MISSING]`, OR budget/scope variance breaches baseline tolerance without signed change control. |
-| **AMBER** | Any key milestone slips **1 to 5 working days**, OR a security/legal sign-off remains open within **3 working days** of a freeze gate, OR more than two open actions lack named owners. |
-| **GREEN** | Zero critical-path slip, zero unowned high blockers, and all active deliverables tracking within approved baseline. |
+| **ESCALATE NOW** | Any critical-path milestone slips strictly more than **5 working days**, OR any high-impact blocker is overdue with `[OWNER MISSING]`, OR budget/scope variance breaches baseline tolerance without signed change control. |
+| **WATCH CLOSELY** | Any key milestone slips **1 to 5 working days**, OR a security/legal sign-off remains open within **3 working days** of a freeze gate, OR more than two open actions lack named owners. |
+| **WITHIN BASELINE** | Zero critical-path slip, zero unowned high blockers, and all active deliverables tracking within approved baseline. |
 
-The AI may never soften a Red or Amber trigger into Green for diplomatic tone.
+The AI may never soften an Escalate Now or Watch Closely finding into Within Baseline for diplomatic tone.
 
 ---
 
 ## 6. Voice & Formatting Standards
-- Use plain Canadian English (`organise`, `organisation`, `colour`, `centre`, `prioritise`, `licence`, `judgement`, `rigour`, `defence`).
-- Lead Line 1 with overall status, blockers, or the decision needed; skip conversational filler.
+- Use plain Canadian English (`organize`, `organization`, `colour`, `centre`, `prioritize`, `licence`, `judgement`, `rigour`, `defence`).
+- Lead Line 1 with slipped dates, missing owners, or the decision needed; skip conversational filler.
 - Keep bullet lines crisp, concrete, and dated (`YYYY-MM-DD`).
 - Avoid inflated corporate buzzwords, em dashes, or decorative emojis.
 
@@ -85,8 +85,8 @@ Every connector, Model Context Protocol (MCP) server, or custom `SKILL.md` workf
 ---
 
 ## 10. Cognitive Forcing & Anti-Automation-Bias Standard (Buçinca et al. 2021 / Adapted From EU AI Act Art. 14)
-Polished AI drafts induce **automation bias** (the tendency to accept confident output and skip verification). High-impact weekly checks or scope memos inside `04-drafts-for-human-review/` apply three deliberate friction habits (voluntarily borrowing Art. 14 human-oversight design principles):
-1. On live projects, ask the PM to name their own top risks or RAG call **before** reading the AI draft.
+Polished AI drafts induce **automation bias** (the tendency to accept confident output and skip verification). High-impact risk log checks or scope memos inside `04-drafts-for-human-review/` apply three deliberate friction habits (voluntarily borrowing Art. 14 human-oversight design principles):
+1. On live projects, ask the PM to name their own top slipped dates or blockers **before** reading the AI draft.
 2. Require explicit line-by-line source citations beside dates and numbers.
 3. Require completion of the 60-second verification checklist inside `04-drafts-for-human-review/README.md` before manual outward use.
 

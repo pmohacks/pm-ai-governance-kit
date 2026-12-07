@@ -7,7 +7,7 @@
 ## Step 1: Apply the Four-Tier Source Hierarchy
 When building evidence for a steering memo, policy proposal, or executive presentation, rank sources strictly in this order:
 1. **Tier 1 (Primary Peer-Reviewed & Preprint Literature):** Published journal articles, ACM/IEEE proceedings, and archived preprints verified by exact DOI or arXiv identifier across open scholarly indexes (OpenAlex, Crossref, Semantic Scholar, arXiv).
-2. **Tier 2 (Official Standards & Statutory Texts):** Published documents from ANSI/PMI, NIST, ISO/IEC, OWASP, OECD, government directives, and enacted regulations.
+2. **Tier 2 (Official Standards & Statutory Texts):** Published documents from PMI, NIST, ISO/IEC, OWASP, OECD, government directives, and enacted regulations.
 3. **Tier 3 (Reputable Empirical Policy & Audit Reports):** Named empirical studies from research institutes (such as RAND Corporation or university working papers) stating sample size (`N`), year, and method.
 4. **Tier 4 (Secondary Commentary: Contextual Only):** Vendor blog posts or opinion pieces; never cite as primary scientific proof without tracing the underlying paper or standard first.
 

@@ -32,7 +32,7 @@ Fill this file once per active project (your AI assistant can help draft it from
 ## 5. Role-Based Stakeholder Map (No Private Personal Details)
 | Role Code | Function | Decision Authority | Update Cadence |
 |---|---|---|---|
-| `[SPONSOR_01]` | Executive Sponsor | Scope, budget, final go-live sign-off | Weekly brief |
+| `[SPONSOR_01]` | Executive Sponsor | Scope, budget, final go-live sign-off | Decision memos |
 | `[LEAD_TECH]` | Engineering / Technical Lead | Architecture, integration risks | Twice weekly |
 | `[VENDOR_A]` | External Delivery Partner | Third-party API milestones | Weekly check-in |
 

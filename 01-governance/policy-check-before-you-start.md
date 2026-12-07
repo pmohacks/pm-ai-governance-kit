@@ -1,7 +1,7 @@
 # Workplace & Client AI Policy Check (Run This First)
 
 ## Notice: Educational Templates Only (Not Legal or Security Advice)
-This checklist provides practical project management habits for organising files and verifying drafts at **$0** under an open MIT Licence, provided **"AS IS"** with no warranty or regulatory certification. It is **not** legal advice, IT security clearance, or compliance sign-off under ISO/IEC 42001, the EU AI Act, or client contracts. You remain responsible for confirming your employer's acceptable-use rules, client non-disclosure agreements (NDAs), and applicable privacy rules before uploading any real work document.
+This checklist provides practical project management habits for organizing files and verifying drafts at **$0** under an open MIT Licence, provided **"AS IS"** with no warranty or regulatory certification. It is **not** legal advice, IT security clearance, or compliance sign-off under ISO/IEC 42001, the EU AI Act, or client contracts. You remain responsible for confirming your employer's acceptable-use rules, client non-disclosure agreements (NDAs), and applicable privacy rules before uploading any real work document.
 
 Taking five minutes to verify these seven points replaces daily guesswork with written clarity.
 
@@ -27,7 +27,7 @@ Verify every item below before dropping real project files into any AI workspace
 Subject: Quick AI Policy Check for [Project Name]
 
 Hi [Name],
-I want to use our approved workplace AI assistant strictly to organise internal meeting notes, risk logs, and status drafts inside a structured project folder. Could you confirm which workspace tier is approved for internal project files, what prompt/file retention applies, and whether our [Client/Vendor] contracts need written sponsor sign-off or extra safeguards before any project files enter the tool? No live external email or ticket integrations will be connected, and every draft stays in human review.
+I want to use our approved workplace AI assistant strictly to organize internal meeting notes, action lists, and draft risk log notes inside a structured project folder. Could you confirm which workspace tier is approved for internal project files, what prompt/file retention applies, and whether our [Client/Vendor] contracts need written sponsor sign-off or extra safeguards before any project files enter the tool? No live external email or ticket integrations will be connected, and every draft stays in human review.
 Thanks, [Your Name]
 ```
 
