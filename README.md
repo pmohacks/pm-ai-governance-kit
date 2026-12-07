@@ -1,63 +1,53 @@
-# PM AI Governance Kit v2.0
+# PM AI Governance Kit v2.1
 
-A free, tool-agnostic folder structure and plain-English governance charter that turns any company-approved AI assistant into an organised, human-governed project workspace without writing code.
+A free, tool-agnostic folder structure and plain-English governance charter that turns any company-approved AI assistant into an organised, human-governed project workspace without writing software code.
 
-When people in videos talk about an "AI harness" or "context engineering", this kit is what they mean in plain project management English. A harness is a clean numbered filing system, a written governance charter, role-based decision boundaries, connector vetting gates, and a mandatory staging inbox where you verify every citation before anything moves outward.
-
----
-
-## Before You Drop Real Work Files (Important Notice)
-
-This starter kit shares practical project management workflows and governance templates for educational use. It is **not** legal advice, information security certification, or compliance sign-off. You remain responsible for verifying your employer's acceptable-use rules, client non-disclosure agreements (NDAs), and applicable privacy obligations before placing real work material inside any AI tool.
-
-Once you confirm five quick answers using `01-governance/policy-check-before-you-start.md` (takes about five minutes), save that confirmation email and move ahead calmly. While waiting on IT or Legal, test the complete workflow risk-free inside `03-projects/sample-project-warehouse-upgrade/` (including our harmless simulated prompt-injection email test).
+When technical videos mention an "AI harness", they simply mean wrapping clean numbered folders, written rules, verification checklists, and human approval stops around an AI assistant so it stops guessing. On Day 1, you only use **two items** from this folder (`START-HERE.md` plus the fake Warehouse practice folder) and keep the rest tucked neatly in reserve.
 
 ---
 
-## Standards & Research Foundation (Version 2.0)
+## Notice: Educational Templates Only (Provided "AS IS")
 
-Every rule and template inside this workspace traces directly back to seven international standards and fourteen peer-reviewed human-factors and security studies documented in `06-research-and-standards/`:
-- **PMI *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (June 2026, ANSI-approved):** translates all 8 guiding principles and 5 performance domains into weekly project habits.
-- **NIST AI RMF 1.0 (2023) & Generative AI Profile NIST AI 600-1 (2024):** operationalises `GOVERN`, `MAP`, `MEASURE`, and `MANAGE` alongside confabulation, privacy, human-AI configuration, and value-chain controls.
-- **ISO/IEC 42001:2023 & ISO/IEC 23894:2023:** provides written policy, impact triage, system documentation, incident logging, and continual improvement records.
-- **EU AI Act (Articles 4 & 14 + July 2026 Digital Omnibus):** reinforces ongoing staff AI literacy and anti-automation-bias human oversight with explicit disengagement authority.
-- **Singapore IMDA *Model AI Governance Framework for Agentic AI* (2026):** covers upfront risk bounding, meaningful accountability, lifecycle technical controls, and responsible operator training.
-- **Canada Directive on Automated Decision-Making (AIA Levels I to IV) & OECD AI Principles:** provides proportional four-level risk triage, peer review, contingency fallback, and decommissioning rules.
-- **OWASP Agentic Top 10 (2026), OWASP MCP Top 10, OWASP Agentic Skills Top 10 & MITRE ATLAS:** enforces read-only inbox scans, untrusted-content isolation, custom-skill inspection, and Lethal Trifecta prevention.
+This kit shares practical project management workflows and governance templates for educational use at **$0** under the MIT Licence (meaning you can copy, customise, and share it inside your organisation for free). It is **not** legal advice, IT security certification, or compliance sign-off under ISO/IEC 42001, the EU AI Act, NIST AI RMF, or any government directive.
+
+Before uploading real project files, complete the 5-minute, 7-question check in `01-governance/policy-check-before-you-start.md` so you stay compliant with employer policies and client non-disclosure agreements (NDAs). While waiting on IT, run every step risk-free inside the completely fictional `03-projects/sample-project-warehouse-upgrade/` practice folder.
+
+> **Tip for `.md` files:** Every file ending in `.md` is plain text. On Windows open it in Notepad, on Mac open it in TextEdit, or upload `.md` files straight into your approved AI chat without converting anything.
 
 ---
 
-## Three Ways to Start in Under Two Minutes
+## Two Safe Ways to Start in Two Minutes
 
-### Option A: Upload the ZIP to Your Approved AI Chat
-1. Download `pm-ai-governance-kit.zip` from `https://pmohacks.com/downloads/pm-ai-governance-kit.zip` (or click the green **Code** button on GitHub and pick **Download ZIP**).
-2. Attach the `.zip` archive (or unzip and attach the root files) inside your company-approved AI workspace.
-3. Paste this opening message:
-   > Read START-HERE.md and AI-GOVERNANCE.md completely first, confirm my workplace policy and connector rules, and walk me through the setup one step at a time.
+### Mode 1: Corporate Browser AI Chat (Most Project Managers)
+If your employer gives you an approved web chat window in your browser:
+1. Unzip `pm-ai-governance-kit.zip` anywhere on your computer (start with `00-OPEN-ME-FIRST.txt`).
+2. Attach `START-HERE.md`, `AI-GOVERNANCE.md`, and the five practice files from `03-projects/sample-project-warehouse-upgrade/` into your approved work AI chat (note: web chats cannot save files back to your hard drive, so `START-HERE.md` instructs the AI to print finished drafts cleanly in chat for you to verify and save).
+3. Paste this exact Day-1 starter prompt:
+   > Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run status and RAID check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
 
-### Option B: Drop the Unzipped Folder Into a Desktop AI Workspace
-1. Unzip `pm-ai-governance-kit.zip` into a dedicated local project folder on your computer.
-2. Open your company-approved desktop AI assistant and scope it strictly to that single folder (never your whole hard drive).
-3. Drop raw notes or exports into `00-drop-files-here/` (or practise on `03-projects/sample-project-warehouse-upgrade/` first) and paste Prompt 2 from `START-HERE.md`.
+### Mode 2: Desktop AI App With Local Folder Access
+If your IT team approved a desktop AI assistant that works directly inside a local folder:
+1. Point your approved assistant strictly at the unzipped `pm-ai-governance-kit/` folder (never your entire computer drive).
+2. Keep web browsing and unapproved email/ticket plugins switched off during project work.
+3. Paste the exact same Day-1 starter prompt above (or use Prompt 2 from `START-HERE.md` after screening messy notes inside `00-drop-files-here/`).
 
-### Option C: Paste the Public GitHub Link Into a Web-Enabled Approved AI
-1. Copy `https://github.com/pmohacks/pm-ai-governance-kit` into your company-approved AI tool.
-2. Send Prompt 3 from `START-HERE.md` so the assistant replicates this exact folder structure, charter, and playbook library for your project.
+*(Never point a company AI session at an external remote URL to fetch live rules dynamically. Local plain-text files keep your rules under your own eyes.)*
 
 ---
 
-## Complete Folder Map (31 Files Across 7 Sections)
+## Complete Folder Map (33 Files Across 8 Sections)
 
 ```text
 pm-ai-governance-kit/
-|-- START-HERE.md                         <-- Onboarding prompts & strict 6-step AI protocol
-|-- AI-GOVERNANCE.md                      <-- 11-section standing charter & safety rules
-|-- GLOSSARY-PLAIN-ENGLISH.md             <-- 18 AI & governance terms in plain PM English
-|-- README.md                             <-- Overview, notice & quick-start guide
-|-- LICENSE                               <-- Open MIT Licence text
+|-- 00-OPEN-ME-FIRST.txt                  <-- Plain-text Day-1 orientation (opens in Notepad/TextEdit)
+|-- START-HERE.md                         <-- Exact starter prompts & 6-step AI operating protocol
+|-- AI-GOVERNANCE.md                      <-- 11-section standing charter & human approval boundaries
+|-- GLOSSARY-PLAIN-ENGLISH.md             <-- Plain PM translations of AI & security vocabulary
+|-- README.md                             <-- Quick start, notice & folder map
+|-- LICENSE                               <-- Open MIT Licence
 |
-|-- 00-drop-files-here/                   <-- Read-only staging inbox for raw notes & CSVs
-|-- 01-governance/                        <-- Policy gate, impact triage, RACI, MCP registry & logs
+|-- 00-drop-files-here/                   <-- Read-only staging inbox (screen secrets out before adding)
+|-- 01-governance/                        <-- 7-check policy gate, impact triage, RACI, registry & logs
 |   |-- policy-check-before-you-start.md
 |   |-- ai-impact-assessment.md
 |   |-- project-context.md
@@ -67,7 +57,7 @@ pm-ai-governance-kit/
 |   |-- ai-change-log.md
 |   `-- incident-and-override-log.md
 |
-|-- 02-playbooks/                         <-- 7 repeatable plain-text Markdown SOPs
+|-- 02-playbooks/                         <-- 7 repeatable plain-English project workflows
 |   |-- 01-organise-my-project-folder.md
 |   |-- 02-meeting-notes-to-actions.md
 |   |-- 03-weekly-status-and-raid-check.md
@@ -77,10 +67,10 @@ pm-ai-governance-kit/
 |   `-- 07-verified-research-and-citations.md
 |
 |-- 03-projects/                          <-- Active project folders
-|   `-- sample-project-warehouse-upgrade/  <-- Fictional sandbox + prompt-injection test email
-|-- 04-drafts-for-human-review/           <-- Staging gate + 60-second verification checklist
-|-- 05-archive/                           <-- Dated snapshots for weekly diffing & rollback
-`-- 06-research-and-standards/            <-- Global crosswalk, scientific studies & open directories
+|   `-- sample-project-warehouse-upgrade/  <-- Fictional Warehouse sandbox + simulated injection test
+|-- 04-drafts-for-human-review/           <-- Staging gate + 60-second anti-autopilot checklist
+|-- 05-archive/                           <-- Prior-week RAID snapshot & processed inbox archive
+`-- 06-research-and-standards/            <-- Voluntary standards crosswalk & 15-source evidence library
     |-- standards-crosswalk.md
     |-- scientific-evidence-library.md
     `-- open-governance-and-research-directory.md
@@ -88,10 +78,23 @@ pm-ai-governance-kit/
 
 ---
 
-## Full Interactive Guide & Free Training
+## Standards & Research Background (Version 2.1)
 
-- Complete interactive guide with walkthroughs, Lethal Trifecta risk checker & 7-standard crosswalk: `https://pmohacks.com/blog/pm-ai-governance-folder-guide/`
-- Free 6-module AI-Native PM training course ($0): `https://pmohacks.com/work-with-ai/`
+For PMO directors, IT security leads, and compliance reviewers inspecting this folder, `06-research-and-standards/` documents how our practical PM habits voluntarily adapt concepts from **7 international frameworks** and **15 peer-reviewed studies, policy reports, and security audits** (never claiming formal certification or regulatory compliance by itself):
+- **PMI *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026, ANSI-approved, ISBN `9781628258912`):** translates its 8 guiding principles and 5 performance domains into project habits.
+- **NIST AI RMF 1.0 (2023) & Generative AI Profile NIST AI 600-1 (2024):** adapts `GOVERN`, `MAP`, `MEASURE`, and `MANAGE` alongside confabulation and information-integrity controls.
+- **ISO/IEC 42001:2023 & ISO/IEC 23894:2023 (Clause 6):** inspires written charter rules, risk/impact triage, system cards, and continual-improvement logs.
+- **EU AI Act (Reg. 2024/1689 Art. 4 & 14 + Digital Omnibus Reg. 2026/1744):** aligns with role-based AI literacy and voluntarily borrows High-Risk Art. 14 human-oversight and stop-authority concepts for everyday PM workflows.
+- **Singapore IMDA *Model AI Governance Framework for Agentic AI* (Jan 2026, updated May 2026):** covers upfront risk bounding, human accountability checkpoints, lifecycle controls, and operator readiness.
+- **Canada *Directive on Automated Decision-Making* (AIA Levels I to IV) & OECD AI Principles:** adapts four-level impact triage and fallback/decommissioning planning.
+- **OWASP 2026 Agentic / MCP / Agentic Skills Top 10 & MITRE ATLAS (`AML.T0051.001`):** guides untrusted-content isolation, tool-poisoning checks, and breaking the Lethal Trifecta.
+
+---
+
+## Companion Guide & Free PM Training
+
+- Step-by-step plain-English field guide: `https://pmohacks.com/blog/pm-ai-governance-folder-guide/`
+- Free 6-module AI workflow course ($0): `https://pmohacks.com/work-with-ai/`
 - Full free project management library: `https://pmohacks.com/`
 
-Maintained by **PMO Hacks** (`hello@pmohacks.com`). Tool-agnostic under an open MIT Licence.
+Maintained by **PMO Hacks** (`hello@pmohacks.com`). Tool-agnostic and free under an open MIT Licence.

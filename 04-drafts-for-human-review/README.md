@@ -1,16 +1,17 @@
 # 04 Drafts for Human Review (Mandatory Staging & Verification Gate)
 
-Every brief, action table, impact memo, or rule edit drafted by your AI assistant lands **here** first with `[DRAFT - HUMAN REVIEW REQUIRED]` at the top.
+Every weekly update, action table, impact memo, or playbook draft prepared by your AI assistant stops **here** first with `[DRAFT - HUMAN REVIEW REQUIRED]` on Line 1 (or prints clearly in chat for you to save here when using corporate browser chat).
 
 ---
 
 ## 60-Second Cognitive Forcing Review Checklist (Complete Before Releasing Any Draft)
 
-Research proves polished AI drafts reduce human verification unless you run explicit checks first. Verify these four items before copying any draft into email or live project trackers:
+Research shows polished AI prose reduces human checking unless you run explicit verification first. Verify these five points before copying any draft into email or live project trackers:
 
-1. **Independent Sanity Match:** Does the Red / Amber / Green call match what you personally heard on this week's calls, with zero soft wording hiding an overdue blocker?
-2. **Primary Citation Check:** Open `02-raid-log.csv` or `03-meeting-notes-raw.md` and spot-check at least three critical dates, numbers, and named owners directly against the source rows.
-3. **Gaps & Untrusted Content Check:** Confirm any `[OWNER MISSING]`, `[DATE MISSING]`, or `[UNCONFIRMED]` tag was resolved by a human (never guessed away) and zero external email text snuck into confirmed decisions.
-4. **Private Placeholder Restoration:** If you worked with safe aliases (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`), swap real names back locally on your own computer just before sending manually.
+1. **Independent RAG Sanity Match:** Does the Red / Amber / Green call match what you personally heard on this week's calls, with zero soft wording hiding an overdue blocker?
+2. **Primary Citation Check:** Open `02-raid-log.csv` or `03-meeting-notes-raw.md` and verify at least three critical dates, numbers, and named owners directly against the exact source rows.
+3. **Scope Boundaries Check:** Did any informal stakeholder or sponsor wish slip quietly into committed deliverables without triggering `02-playbooks/04-scope-change-impact-memo.md`?
+4. **Gaps & Untrusted Content Check:** Confirm every `[OWNER MISSING]`, `[DATE MISSING]`, or `[UNCONFIRMED]` tag was resolved by a human (never guessed) and zero outside email directives leaked into decisions.
+5. **Private Placeholder Restoration:** If working locally with permitted placeholders (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`), swap real details back privately on your own computer just before manual sending.
 
-Once approved and sent manually, move superseded snapshots to `05-archive/` with a `YYYY-MM-DD-` date prefix.
+Once verified and shared manually, save dated baseline snapshots inside `05-archive/`.

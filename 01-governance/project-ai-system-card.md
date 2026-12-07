@@ -1,6 +1,6 @@
 # Project AI System Card & Data Provenance Sheet
 
-**Research alignment:** Adapted from Margaret Mitchell et al. (*Model Cards for Model Reporting*, ACM FAT* 2019), Timnit Gebru et al. (*Datasheets for Datasets*, Communications of the ACM 2021), and PMI's *Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (2026: Data Quality & Transparency).
+**Research alignment:** Adapted from Margaret Mitchell et al. (*Model Cards for Model Reporting*, *ACM FAT\* 2019*), Timnit Gebru et al. (*Datasheets for Datasets*, *Communications of the ACM* 2021), and PMI's *Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (2026: Data Quality & Transparency).
 
 Fill out this one-page sheet once per project so anyone stepping into your folder knows what the AI workflow was designed to do, which data feeds it, where it fails reliably, and when to retire it.
 

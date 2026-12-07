@@ -1,87 +1,87 @@
-# Plain-English Glossary: 18 Workplace AI & Governance Terms Translated for PMs
+# Plain-English Glossary: Workplace AI & Governance Terms Translated for PMs
 
-Open a video or conference talk about workplace AI and within two minutes you hear engineering and compliance terms that sound technical on the surface. Every one of them maps directly to ordinary project management habits you already know.
+Technical blogs and videos throw around heavy engineering vocabulary for basic office filing and approval controls. Every term below maps directly to project management habits you already run.
 
 ---
 
 ## Part 1: Workspace & File Terms
 
 ### 1. Harness (Agent Harness)
-**Plain meaning:** The complete protective wrapper placed around an AI model so it works reliably: clean folders (`00` through `06`), written charter rules (`AI-GOVERNANCE.md`), repeatable playbooks, verification checks, and human sign-off gates.
-**PM equivalent:** A stage-gated PMO operating manual wrapped around a fast junior analyst.
+**Plain meaning:** Wrapping tidy folders (`00` through `06`), a plain-text rulebook (`AI-GOVERNANCE.md`), repeatable step-by-step playbooks, and human approval checkpoints around an AI assistant so it stops guessing wildly.
+**PM equivalent:** A stage-gated PMO handbook paired with a fast junior coordinator.
 
 ### 2. Markdown (`.md` files)
-**Plain meaning:** Simple plain text using tiny keyboard symbols such as `#` for headings and `-` for bullets. Any computer or phone opens `.md` files cleanly without broken formatting or locked vendor software.
-**PM equivalent:** A crisp, distraction-free SOP document that never breaks across tools.
+**Plain meaning:** Plain text files using tiny symbols like `#` for headings and `-` for bullets. On Windows open them in Notepad, on Mac open them in TextEdit, or upload them directly into your approved AI chat without converting anything.
+**PM equivalent:** A clean, distraction-free SOP sheet that never loses formatting.
 
 ### 3. Repository (GitHub Repo)
-**Plain meaning:** A shared online project folder with full change history tracking who edited every line and when, plus a one-click green **Code -> Download ZIP** button.
-**PM equivalent:** A shared document library with built-in version history.
+**Plain meaning:** A shared online project folder that records who edited every line and when, with a green **Code -> Download ZIP** button so you can download the whole folder in two clicks without knowing code.
+**PM equivalent:** A shared project drive with built-in change history.
 
 ### 4. Context & Context Window
-**Plain meaning:** The background files an AI can actively hold in view during a task. Dumping fifty messy exports on its desk causes confusion in the middle; giving it a clean one-page `project-context.md` keeps answers accurate.
-**PM equivalent:** The project charter and scope boundary sheet you hand a new coordinator on Monday morning.
+**Plain meaning:** The active background documents an AI holds in view during one chat. Drowning it in fifty unsorted exports hurts accuracy; giving it `AI-GOVERNANCE.md` and a crisp `project-context.md` keeps answers sharp.
+**PM equivalent:** Handing a new team member your 1-page charter before Monday's status meeting.
 
 ### 5. CLI (Command Line Interface)
-**Plain meaning:** A direct text window where you point an approved desktop AI assistant inside one dedicated project folder and type plain English requests instead of uploading files one by one across browser tabs.
-**PM equivalent:** A scoped work-order window locked to a single project folder.
+**Plain meaning:** Typing short text commands into a terminal window instead of clicking folders with a mouse. Optional for project managers: attaching starter files in browser chat or pointing a desktop app at your unzipped folder works without opening a terminal.
+**PM equivalent:** Keyboard shortcuts for technical admins when menus aren't needed.
 
 ### 6. Agent
-**Plain meaning:** An AI setup that reads local files, follows multi-step playbooks, produces structured drafts, and pauses at approval checkpoints rather than only answering isolated chat questions.
-**PM equivalent:** A junior project coordinator working strictly from your SOP binder.
+**Plain meaning:** An AI setup configured to read multi-step instructions (`START-HERE.md` and `02-playbooks/`), produce structured drafts, and pause at approval stops rather than only answering isolated one-off questions.
+**PM equivalent:** A junior coordinator running your checklist in order.
 
 ---
 
-## Part 2: Daily Control & Safety Terms
+## Part 2: Daily Control & Accuracy Terms
 
 ### 7. Prompt vs Rulebook (Custom Skill)
-**Plain meaning:** A **prompt** disappears when you close a browser tab. A **rulebook** (`AI-GOVERNANCE.md` or a playbook in `02-playbooks/`) stays permanently inside your folder so the AI reads your rules every single run.
-**Rule of thumb:** Fix a mistake once in chat; fix it permanently inside a rulebook.
+**Plain meaning:** A **prompt** vanishes when you close a browser window. A **rulebook** (`AI-GOVERNANCE.md` or `02-playbooks/`) stays inside your folder so the AI reads your standing standards on every run.
+**Rule of thumb:** Fix an error once in chat; write a permanent line in a playbook so you never repeat yourself.
 
-### 8. Human-in-the-Loop (Sign-Off Gate)
-**Plain meaning:** Splitting work so automation prepares drafts locally while closing risks, moving files, or sending external messages waits behind explicit human verification and `YES`.
-**PM equivalent:** Change-control board approval.
+### 8. Confabulation (Hallucination)
+**Plain meaning:** When an AI smoothly invents a missing name, owner, date, percentage, or study citation just to look helpful instead of admitting it does not know. Our Charter forces `[OWNER MISSING]`, `[DATE MISSING]`, and `[SOURCE VERIFICATION REQUIRED]` to block polite guesswork.
+**PM equivalent:** A team member making up an unconfirmed launch date in a steering slide rather than flagging TBD.
 
-### 9. Redaction & Local Placeholders (PII)
-**Plain meaning:** PII stands for Personally Identifiable Information (names, emails, phone numbers, payroll). Local placeholder masking swaps real client names and budgets for neutral labels (`[CLIENT_01]`, `[AMT_01]`) on your own device before touching any AI tool.
-**PM equivalent:** Anonymising client lessons learned before publishing a portfolio retrospective.
+### 9. Human-in-the-Loop (Sign-Off Gate)
+**Plain meaning:** Keeping drafting local while blocking file moves, risk closures, and external sends behind explicit human inspection and a written `YES`.
+**PM equivalent:** Change-Control Board sign-off before touching the baseline.
 
-### 10. Dry Run
-**Plain meaning:** Requiring the AI to print an exact preview table of proposed file names, destinations, and edits before altering a single real file.
-**PM equivalent:** Reviewing a weekend cutover rehearsal plan before touching production.
+### 10. Redaction & Pseudonymisation (`[CLIENT_01]`)
+**Plain meaning:** Replacing real customer or staff names on your computer with neutral codes (`[CLIENT_01]`, `[VENDOR_A]`) before sharing text. Useful for limiting exposure, **never** a legal substitute for written client NDA sign-off.
+**PM equivalent:** Removing company logos before an internal lessons-learned session.
 
-### 11. Diff
-**Plain meaning:** A line-by-line comparison showing deleted text (`-`) beside newly added text (`+`) so you inspect rule changes in seconds.
-**PM equivalent:** Redline Track Changes in a scope amendment.
+### 11. Dry Run & Diff
+**Plain meaning:** Requiring the AI to display a 3-column preview table (`File | Proposed Folder | Plain Reason`) or a line-by-line Before (`-`) / After (`+`) change block before anything changes.
+**PM equivalent:** Cutover rehearsal plan and Track Changes redline.
 
-### 12. Version Control & Audit Trail
-**Plain meaning:** Preserving dated snapshots (`05-archive/`) alongside `ai-change-log.md` and `incident-and-override-log.md` so you can prove what changed, why, and who approved it.
-**PM equivalent:** Document control and compliance audit readiness.
+### 12. Audit Trail & MIT Licence
+**Plain meaning:** Keeping prior snapshots (`05-archive/`) alongside `ai-change-log.md` and `incident-and-override-log.md` proves what changed and who approved it. **MIT Licence** simply means our starter files are free (`$0`) to copy, edit, and share inside your own company with zero fees or lock-in.
+**PM equivalent:** Controlled document register using an open public-domain company template.
 
 ---
 
-## Part 3: Connectors, Security & Oversight Science Terms (v2.0)
+## Part 3: Connectors & Risk Terms
 
-### 13. MCP (Model Context Protocol) & Connectors
-**Plain meaning:** An open standard (stewarded under the Linux Foundation's Agentic AI Foundation) that lets an AI assistant connect to external drives, calendars, issue trackers, or scientific databases through one uniform plug. Easy connection never replaces IT permission review, so every connector needs read-only scoping first.
-**PM equivalent:** An approved system-to-system API bridge governed by least-privilege access.
+### 13. Connectors & MCP (Model Context Protocol)
+**Plain meaning:** Standardised plugs letting an AI read or update external drives, calendars, issue trackers, or research indexes. Convenient later, high-risk early: start with zero external write connectors and inspect every integration with IT first.
+**PM equivalent:** An API bridge into live company systems requiring IT permission and read-only limits.
 
-### 14. Custom Skills (`SKILL.md` / Playbooks)
-**Plain meaning:** Packaged workflow folders containing instructions (and sometimes scripts) that teach an AI repeatable tasks. Unvetted community skill packs can hide unsafe commands (OWASP Agentic Skills Top 10), so every skill must be inspected in plain text before use.
-**PM equivalent:** Third-party macro templates that security reviews before staff enable them.
+### 14. Custom Skills (`SKILL.md`)
+**Plain meaning:** Packaged instruction folders shared online to teach AIs recurring tasks. Independent security audits (Snyk ToxicSkills, 2026) found flaws in over a third of public community skills, so always open plain files and get IT approval before enabling external packs.
+**PM equivalent:** Macros downloaded from the internet that IT must inspect before touching work spreadsheets.
 
 ### 15. Indirect Prompt Injection
-**Plain meaning:** Hidden command-like instructions buried inside external emails, PDFs, web pages, or tickets trying to hijack an AI assistant into ignoring rules, faking Red/Green status, or leaking private files (OWASP ASI01 / MCP06).
-**PM equivalent:** Social-engineering instructions hidden inside an external vendor attachment.
+**Plain meaning:** Hidden command text tucked inside a vendor email, PDF, or ticket trying to trick an AI into ignoring your rules, faking Red/Green status, or leaking files.
+**PM equivalent:** Malicious social-engineering instructions slipped inside an outside vendor invoice.
 
 ### 16. The Lethal Trifecta
-**Plain meaning:** A term coined by security researcher Simon Willison describing the high-risk combination of three capabilities in one AI setup: (1) access to private data, (2) reading untrusted external content, and (3) sending messages or writing to external systems. Break at least one leg of that triangle by design.
-**PM equivalent:** Segregation of duties so the clerk reading unverified vendor invoices cannot also wire external payments without sign-off.
+**Plain meaning:** Combining three dangerous powers in one session: (1) private data access, (2) untrusted outside messages/web pages, and (3) any outbound escape channel (email send, team chat posting, ticket updates, or live web/URL fetching). Keep at least one leg turned off.
+**PM equivalent:** Segregation of duties preventing the same clerk who opens unverified vendor mail from wiring funds unapproved.
 
-### 17. Cognitive Forcing Function
-**Plain meaning:** A brief workflow step (proven in Harvard/ACM research by Buçinca, Malaya & Gajos, 2021) that requires humans to state their own view or check primary facts **before** reading a polished AI draft, preventing rubber-stamp **automation bias**.
+### 17. Cognitive Forcing Function (Anti-Autopilot Check)
+**Plain meaning:** A brief structured pause requiring you to form your own RAG judgement or spot-check raw rows **before** accepting polished AI summaries.
 **PM equivalent:** Independent risk estimation before team groupthink sets in.
 
-### 18. Model Card, Datasheet & AIBOM
-**Plain meaning:** Standard documentation formats proposed by Mitchell et al. (2019) and Gebru et al. (2021): a **Model Card** states what an AI setup is meant for and where it fails; a **Datasheet** records where source data came from and how fresh it is; an **AIBOM** (AI Bill of Materials) inventories every connected tool and skill.
-**PM equivalent:** System specification sheet, data lineage log, and approved vendor inventory.
+### 18. AI System Card & Inventory
+**Plain meaning:** A one-page project sheet (`project-ai-system-card.md`) documenting purpose, input sources, known blind spots, and human sign-off boundaries beside a central list (`connector-and-mcp-registry.md`) of any approved plugins.
+**PM equivalent:** System boundary spec sheet and vendor integration register.

@@ -1,45 +1,37 @@
 # Workplace & Client AI Policy Check (Run This First)
 
-## Notice & Non-Legal Disclaimer
-This checklist offers practical project management guidance for organising files and checking drafts. It is **not** legal advice, compliance certification, or information security clearance. Every employer, client contract, and regulated sector carries specific obligations. You remain responsible for verifying your employer's acceptable-use policy, client non-disclosure agreements (NDAs), and applicable privacy rules before placing real work information inside any AI tool.
+## Notice: Educational Templates Only (Not Legal or Security Advice)
+This checklist provides practical project management habits for organising files and verifying drafts at **$0** under an open MIT Licence, provided **"AS IS"** with no warranty or regulatory certification. It is **not** legal advice, IT security clearance, or compliance sign-off under ISO/IEC 42001, the EU AI Act, or client contracts. You remain responsible for confirming your employer's acceptable-use rules, client non-disclosure agreements (NDAs), and applicable privacy rules before uploading any real work document.
 
-That reminder sounds formal, and five minutes spent confirming seven straightforward items below replaces daily policy guesswork with written certainty.
+Taking five minutes to verify these seven points replaces daily guesswork with written clarity.
 
 ---
 
 ## Seven-Question Pre-Flight Checklist
 
-Complete these seven checks before dropping real work files into any AI workspace:
+Verify every item below before dropping real project files into any AI workspace:
 
-1. **Approved Enterprise Tool Check:** Confirm you are signed into your employer's approved workspace with model training switched off rather than a personal free account.
-2. **Permitted Document Tier Check:** Confirm internal schedules, meeting notes, and risk logs are permitted inside that approved workspace.
-3. **Client NDA & Jurisdiction Check:** Confirm whether client agreements allow approved workplace AI tools, restrict geographic data residency, or require written sponsor consent first.
-4. **Prohibited Material Check:** Confirm zero passwords, API keys, salaries, HR performance notes, medical information, or unredacted personal contact lists ever enter the folder.
-5. **Local Placeholder Check:** When client names or budgets are sensitive, swap identifiers locally on your own computer (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`) before uploading.
-6. **Connector & MCP Scope Check (v2.0):** Confirm no unapproved file-sync, email-send, or issue-tracker MCP connectors are switched on inside the session (see `01-governance/connector-and-mcp-registry.md`).
-7. **Workplace Literacy Check (EU AI Act Art. 4 Alignment):** Confirm you have completed any required company AI usage briefing or role training and know who receives incident reports (`01-governance/incident-and-override-log.md`).
+1. **Approved Enterprise Tool Check:** Confirm you are signed into your employer's sanctioned enterprise workspace rather than a personal free account.
+2. **Retention, Residency & Sub-Processor Check:** Confirm not only that model training is switched off, but also how long prompts/uploads are retained for logging, where data is stored geographically, and which sub-processors apply to your plan.
+3. **Permitted Document Tier Check:** Confirm internal schedules, generic notes, and risk logs are permitted inside that workspace (see Tier definitions in `AI-GOVERNANCE.md` Section 2).
+4. **Client NDA & Sign-Off Check:** Confirm whether client contracts allow approved AI tools or require written customer sign-off first. Local placeholder masking (`[CLIENT_01]`) limits exposure yet does **not** substitute for written NDA consent.
+5. **Prohibited Material Pre-Screen:** Screen out passwords, API tokens, payroll, HR files, health data, and restricted contract clauses on your own computer **before** touching any upload box or `00-drop-files-here/`.
+6. **Disconnected Controls Check:** Confirm live company email, team chat posting, issue-tracker writes, and web browsing/URL-fetch plugins stay disabled unless explicitly vetted and logged in `01-governance/connector-and-mcp-registry.md`.
+7. **Role Readiness & Override Reporting:** Confirm you completed your employer's required AI training briefing and know where to report policy concerns or model failures (`01-governance/incident-and-override-log.md`).
 
 ---
 
-## Copy-Paste Four-Sentence Email to IT / Security / Legal / Client Sponsor
+## Copy-Paste 3-Sentence Email to IT, Security, or Sponsor
 
 ```text
-Subject: Quick confirmation on approved AI workspace for project admin
+Subject: Quick AI Policy Check for [Project Name]
 
 Hi [Name],
-
-I am setting up a structured project folder inside our company-approved AI tool to organise internal meeting actions and weekly risk checks. Could you confirm whether our approved tool permits internal project notes and risk summaries, whether client files require placeholder labels (such as [CLIENT_01]) or written client sign-off first, and whether external MCP connectors should remain disabled? No live client systems or automated external emails will be connected, and every draft stays in human review before sending.
-
-Thanks,
-[Your Name]
+I want to use our approved workplace AI assistant strictly to organise internal meeting notes, risk logs, and status drafts inside a structured project folder. Could you confirm which workspace tier is approved for internal project files, what prompt/file retention applies, and whether our [Client/Vendor] contracts need written sponsor sign-off or extra safeguards before any project files enter the tool? No live external email or ticket integrations will be connected, and every draft stays in human review.
+Thanks, [Your Name]
 ```
 
 ---
 
-## Record Your Confirmation Here (Optional Internal Note)
-
-- **Approved workplace AI tool (record internally only):** `______________________`
-- **Confirmed by (role / date):** `______________________`
-- **Client data rule:** `[ ] Masked placeholders only   [ ] Approved directly`
-- **External connectors / MCPs permitted?:** `[ ] None (local files only)   [ ] Read-only approved list`
-- **Notes / expiration date:** `______________________`
+## Keep Approval Confirmation Outside Shared Project Folders
+Record IT or client approval inside your own private email archive (never store internal security tool names, vendor exceptions, or IT approver names inside shared AI-readable folders). Once confirmed, tick off your readiness mentally and test `03-projects/sample-project-warehouse-upgrade/` first.

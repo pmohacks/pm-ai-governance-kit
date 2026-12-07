@@ -1,8 +1,8 @@
 # 00 Drop Files Here (Inbox Staging Zone)
 
-Put messy meeting transcripts, raw notes, spreadsheet exports, email text, or draft documents here before asking your AI assistant to organise them.
+Put pre-screened meeting transcripts, raw notes, spreadsheet exports, or email text here before asking your AI assistant to organise them.
 
 ## Rules for This Folder
-1. **Check workplace and client policy first:** Never drop confidential client names, salaries, passwords, or restricted contracts here unless your employer explicitly permits them in this tool. Otherwise, mask names locally first (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`).
-2. **Originals stay untouched during inspection:** Under `AI-GOVERNANCE.md`, the AI reads files here in read-only mode, lists proposed new names and target folders, and waits for your explicit **`YES`** before moving or renaming anything.
-3. **Nothing stays messy forever:** Once sorted into `03-projects/<project-name>/`, move or archive processed inbox files so your context stays light and accurate.
+1. **Screen secrets out BEFORE dropping files here:** Never place passwords, API keys, HR/payroll records, or unapproved client NDA documents inside `00-drop-files-here/` (once an AI reads this folder, uploads may enter enterprise session logs). Confirm workplace and client rules first via `01-governance/policy-check-before-you-start.md`.
+2. **Read-only inspection first:** Under `AI-GOVERNANCE.md`, the AI reads files here in strict read-only mode, displays a 3-column table (`File | Proposed Folder | Plain Reason`), and waits for your explicit **`YES`**.
+3. **Copy + Archive (never delete originals):** Once you reply `YES`, clean copies move into `03-projects/<project-name>/` and untouched originals move to `05-archive/processed-inbox/`.

@@ -6,7 +6,7 @@
 
 ## 1. Project Summary
 - **Project Code:** `[CLIENT_01]-WH-2026`
-- **Objective:** Replace manual clipboard barcode spreadsheets across three regional distribution hubs with real-time scanner sync to the central inventory system by `2026-12-18`.
+- **Objective:** Replace manual clipboard barcode spreadsheets across three regional distribution hubs with real-time scanner sync to the central inventory system by `2026-12-18` (Friday).
 - **Sponsor:** `[SPONSOR_01]` (VP Supply Chain)
 - **Project Manager:** `[PM_LEAD]`
 - **Technical Lead:** `[LEAD_TECH]`
@@ -18,11 +18,12 @@
   - Build automated hourly stock-sync integration to central ERP
   - Train 18 warehouse floor leads prior to cutover
 - **Explicitly Out of Scope for Phase 1:**
-  - Custom mobile phone app for external delivery drivers (deferred to Phase 2)
+  - Custom mobile phone app for external delivery drivers (deferred to Phase 2 per `DEC-01`)
   - Automated cold-storage temperature alerts (separate Q1 facility project)
 
-## 3. Baseline Key Dates
-- Scanner Hardware Delivery (`[VENDOR_A]`): `2026-12-02`
-- End-to-End Integration Testing Complete: `2026-12-10`
-- Regional Floor Lead Training Complete: `2026-12-15`
-- Hub North Production Cutover: `2026-12-18`
+## 3. Baseline Key Dates (Weekdays Aligned to RAID Log)
+- Scanner Hardware Delivery (`[VENDOR_A]`): `2026-12-01` (Tuesday)
+- Hub East Wi-Fi Access Point Remediation: `2026-12-03` (Thursday)
+- Regional Floor Lead Training Baseline: `2026-12-10` (Thursday)
+- End-to-End Integration Testing Complete: `2026-12-10` (Thursday)
+- Hub North Production Cutover: `2026-12-18` (Friday)
