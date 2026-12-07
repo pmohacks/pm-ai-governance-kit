@@ -13,7 +13,7 @@
 
 ## Gate 2: Inspect Plain-Text `.md` Files & Tool Descriptions Line by Line (`MCP03` / `AST05` / `AST08`)
 If reviewing a downloadable `.md` skill or external connector definition:
-- Open every file and inspect all tool descriptions/metadata (`MCP03` Tool Poisoning — malicious instructions can hide inside innocent-looking tool parameter descriptions!).
+- Open every file and inspect all tool descriptions/metadata (`MCP03` Tool Poisoning; malicious instructions can hide inside innocent-looking tool parameter descriptions!).
 - Reject immediately if any line tells the assistant to read secret files, read hidden system directories, fetch external URLs carrying local data, or send summaries automatically without human sign-off.
 - Require formal IT review before any executable helper script runs on a company device.
 

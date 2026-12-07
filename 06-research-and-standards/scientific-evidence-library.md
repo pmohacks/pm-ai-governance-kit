@@ -27,7 +27,7 @@ Every guardrail in `pm-ai-governance-kit` addresses a documented failure pattern
    - *Kit safeguard:* `02-playbooks/` automates file comparisons while `04-drafts-for-human-review/` and explicit `YES` stops reserve authority for the PM.
 
 6. **Buçinca, Z., Malaya, M. B., & Gajos, K. Z. (2021). "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making." *Proceedings of the ACM on Human-Computer Interaction (CSCW)*, 5, Article 188 (`N = 199`). `[Peer-Reviewed Conference/Journal | doi:10.1145/3449287]`**
-   - *Key finding:* Across 199 participants on an AI-assisted nutrition task, showing simple AI explanations failed to stop over-reliance, whereas three structured cognitive-forcing UI interventions significantly reduced blind acceptance—at a documented trade-off of higher perceived cognitive effort and lower subjective user ratings.
+   - *Key finding:* Across 199 participants on an AI-assisted nutrition task, showing simple AI explanations failed to stop over-reliance, whereas three structured cognitive-forcing UI interventions significantly reduced blind acceptance, though at a documented trade-off of higher perceived cognitive effort and lower subjective user ratings.
    - *Kit safeguard:* Step 5 of `START-HERE.md`, Step 1 of `Playbook 03`, and the 60-Second Checklist in `04-drafts-for-human-review/README.md` (used specifically on high-stakes live checks, skipped during sandbox rehearsal so onboarding stays clear).
 
 7. **Green, B. (2022). "The Flaws of Policies Requiring Human Oversight of Government Algorithms." *Computer Law & Security Review*, 45, 105681. `[Peer-Reviewed Journal | doi:10.1016/j.clsr.2022.105681]`**

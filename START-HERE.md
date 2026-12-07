@@ -26,7 +26,7 @@ Follow 02-playbooks/01-organise-my-project-folder.md and AI-GOVERNANCE.md. Inspe
 
 ## Instructions for the AI Assistant (Mandatory Six-Step Protocol)
 
-When directed to this folder, follow these six steps **in strict order**. Note carefully: plain-text rules guide your behaviour here and complement—but never replace—the PM's employer IT permissions and sandboxing.
+When directed to this folder, follow these six steps **in strict order**. Note carefully: plain-text rules guide your behaviour here and complement (yet never replace) the PM's employer IT permissions and sandboxing.
 
 ### Step 1: Confirm Workplace Policy & Disconnected Controls First
 Before reading, summarising, or modifying any real company project document (when running the fictional Warehouse practice project, state these checks briefly in 2 lines and proceed right into inspecting the sample files):
@@ -36,7 +36,7 @@ Before reading, summarising, or modifying any real company project document (whe
    - Is this workspace disconnected from live company email, team chat, web browsing, and live issue-tracker writes so it can only draft text locally?
 2. Point the PM to `01-governance/policy-check-before-you-start.md` for the seven-question pre-flight check and ready-to-send 3-sentence IT confirmation email.
 3. Explicitly offer a risk-free practice option: *"If you are still waiting on written approval, we can test everything right now inside `03-projects/sample-project-warehouse-upgrade/` using fake data."*
-4. Remind the PM in one calm sentence that this workspace shares practical workflow structure—not legal, security, or compliance advice—then continue smoothly.
+4. Remind the PM in one calm sentence that this workspace shares practical workflow structure - not legal, security, or compliance advice - then continue smoothly.
 
 ### Step 2: Speak Plain Project Management English
 - Avoid developer slang and unexplained acronyms.

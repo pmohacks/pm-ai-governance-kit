@@ -19,7 +19,7 @@
 **All 5 Performance Domains:**
 1. **Stakeholder Expectations:** Explicit sign-off gates (`decision-rights-raci.md`) and clear disclosure boundaries (`project-ai-system-card.md`).
 2. **Scope:** Baseline Phase 1 boundaries protected by `01-charter-summary.md` and `02-playbooks/04-scope-change-impact-memo.md`.
-3. **Architecture and Design for Quality and Reliability:** Modular `00`–`06` separation, read-only Charter integrity (`AI-GOVERNANCE.md` Sec. 7), and broken Lethal Trifecta architecture (Sec. 9).
+3. **Architecture and Design for Quality and Reliability:** Modular `00` to `06` separation, read-only Charter integrity (`AI-GOVERNANCE.md` Sec. 7), and broken Lethal Trifecta architecture (Sec. 9).
 4. **Strategy Execution:** Prioritised weekly RAID diffs (`Playbook 03`) and measurable decision logs (`04-decision-log.md`).
 5. **Risk and Uncertainty:** Proactive customs/blocker escalation, simulated injection drills (`05-vendor-email-untrusted-test.md`), and Sec. 11 disengagement fallback.
 
@@ -47,15 +47,15 @@
 ---
 
 ## 5. Singapore IMDA *Model AI Governance Framework for Agentic AI* (Published 22 Jan 2026, Updated 20 May 2026)
-- **Dimension 1 (Assess & Bound Risks Upfront):** 4-level impact triage with score-4 hard veto + Tier 1–4 data classification.
+- **Dimension 1 (Assess & Bound Risks Upfront):** 4-level impact triage with score-4 hard veto + Tier 1-4 data classification.
 - **Dimension 2 (Make Humans Meaningfully Accountable):** `decision-rights-raci.md` blocks AI outbound writes (`X`) and preserves `A` sign-off for named humans.
 - **Dimension 3 (Implement Technical Controls Across Lifecycle):** Immutable Charter (`AI-GOVERNANCE.md` Sec. 7), dry-run previews (`START-HERE.md` Step 5), untrusted-content isolation (`Sec. 8`), and 5-gate connector vetting (`Playbook 06`).
 - **Dimension 4 (Enable End-User Responsibility):** Plain-English onboarding (`00-OPEN-ME-FIRST.txt` + `START-HERE.md`) and explicit limitation disclosure (`project-ai-system-card.md`).
 
 ---
 
-## 6. Canada *Directive on Automated Decision-Making* (AIA Levels I–IV) & OECD AI Principles
-- **Proportional Impact Triage:** `01-governance/ai-impact-assessment.md` adapts Canada's Levels I–IV into scaled project guardrails with peer review at Level III and automatic Level IV escalation on any factor score of 4.
+## 6. Canada *Directive on Automated Decision-Making* (AIA Levels I to IV) & OECD AI Principles
+- **Proportional Impact Triage:** `01-governance/ai-impact-assessment.md` adapts Canada's Levels I to IV into scaled project guardrails with peer review at Level III and automatic Level IV escalation on any factor score of 4.
 - **Contingency & Decommissioning Plans:** Prior-week `05-archive/` snapshots, Sec. 11 off-switch rules, and `project-ai-system-card.md` Section 4 closeout checklists.
 
 ---
