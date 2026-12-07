@@ -1,13 +1,24 @@
 START WITH THIS FILE (READ ME FIRST IN NOTEPAD OR TEXTEDIT)
 ================================================================
 
-Welcome to the PM AI Governance Starter Kit (v2.2).
+Welcome to the PM AI Governance Starter Kit (v2.3).
 Nothing here requires coding or terminal commands.
 
 You only use SEVEN STARTER FILES on Day 1:
   1. START-HERE.md
   2. AI-GOVERNANCE.md
   3-7. The 5 practice files inside 03-projects/sample-project-warehouse-upgrade/ (100% fake data)
+
+HOW TO TRY THIS WITH ZERO PRESSURE
+1. TEST ON YOUR OWN TIME FIRST (OPTIONAL): If you want to compare tools calmly, you can test a personal subscription on one, two, or three AI apps using strictly the 100% fake Warehouse files below (never real company data on personal tools).
+2. CREATE A "PROJECT" IN YOUR AI (OR OPEN A NEW CHAT): Most AI tools let you create a reusable Project folder right inside the app. Attach these 7 starter files once so every conversation inside that Project keeps your rules and context.
+3. RUN PROMPT 0 FIRST TO SEE HOW IT WORKS:
+
+   Review the files I attached from this starter folder and explain in plain English what each part does, what rules it sets, and how I should run the fake Warehouse practice project.
+
+4. THEN RUN PROMPT 1 (WAREHOUSE SANDBOX RISK LOG CHECK):
+
+   Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
 
 HOW TO OPEN .md FILES ON WINDOWS OR MAC
 - Files ending in .md are plain text files.
@@ -17,17 +28,7 @@ HOW TO OPEN .md FILES ON WINDOWS OR MAC
 
 BEFORE UPLOADING ANY REAL COMPANY FILE
 - Open 01-governance/policy-check-before-you-start.md and confirm your employer AI rules and client contracts allow this tool.
-- Practise safely on the fake Warehouse Upgrade folder while waiting on IT approval.
-
-WHICH WAY ARE YOU RUNNING THIS?
-- MODE 1 (Corporate Browser AI Chat - Most PMs):
-  Attach those 7 starter files (START-HERE.md, AI-GOVERNANCE.md, and the 5 files in 03-projects/sample-project-warehouse-upgrade/) in your approved work AI chat, then paste this exact Day-1 Prompt:
-
-  Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
-
-- MODE 2 (Desktop AI Folder App):
-  Unzip this whole folder onto your computer, open your approved desktop AI tool strictly inside this single folder (never your whole hard drive), and paste the exact same Day-1 Prompt above.
-
-NEVER paste an external web link into your work AI session to fetch governance rules remotely. Always keep your rules inside local plain-text files you control.
+- Desktop folder users: point your approved desktop AI strictly inside this single unzipped folder (never your whole hard drive).
+- NEVER paste an external web link into your work AI session to fetch governance rules remotely. Always keep rules inside local plain-text files you control.
 
 IMPORTANT NOTICE: Educational project management templates provided AS IS under the MIT Licence. Not legal advice, IT security certification, or regulatory compliance sign-off.

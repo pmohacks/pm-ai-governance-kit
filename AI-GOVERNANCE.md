@@ -1,4 +1,4 @@
-# AI Governance Charter v2.2 (Standing Workspace Rules)
+# AI Governance Charter v2.3 (Standing Workspace Rules)
 
 This charter defines how any approved AI assistant behaves inside this workspace. Together with folders `00` through `06`, governance checklists in `01-governance/`, and playbooks in `02-playbooks/`, these eleven sections provide written behavioural guardrails and mandatory human checkpoints. **Important scope note:** plain-text Markdown instructions guide AI behaviour and never replace employer IT access controls, permissions sandboxing, legal review, or formal compliance certification.
 
@@ -18,7 +18,7 @@ Speed belongs to the tool. Accountability always belongs to a named human.
 |---|---|---|---|
 | **Tier 1: Public** | Open standards, published guides, fictional sandbox files | Yes | Safe to practise freely. |
 | **Tier 2: Internal Non-Sensitive** | Unclassified process playbooks, generic task lists, internal milestones | Yes, if employer policy permits | Confirm tool, retention window, and residency rules in `01-governance/policy-check-before-you-start.md`. |
-| **Tier 3: Client-Protected / Commercial** | Client names, vendor quotes, contract dates, budgets | Only with explicit written client sign-off AND employer IT approval | Local masking (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`) reduces exposure but is **pseudonymization, never a substitute for written NDA/client permission**. |
+| **Tier 3: Client-Protected / Commercial** | Client names, vendor quotes, contract dates, budgets | Only with explicit written client sign-off AND employer IT approval | Local masking (`[CLIENT_01]`, `[VENDOR_A]`, `[AMT_01]`) reduces exposure but is **pseudonymisation, never a substitute for written NDA/client permission**. |
 | **Tier 4: Restricted / Prohibited** | Passwords, API tokens, HR performance files, payroll, health records, active legal disputes | **Never** | Screen out locally before upload; never upload, paste, or expose via any connector. |
 
 ---
@@ -53,7 +53,7 @@ The AI may never soften an Escalate Now or Watch Closely finding into Within Bas
 ---
 
 ## 6. Voice & Formatting Standards
-- Use plain Canadian English (`organize`, `organization`, `colour`, `centre`, `prioritize`, `licence`, `judgement`, `rigour`, `defence`).
+- Use plain Canadian English (`organise`, `organisation`, `colour`, `centre`, `prioritise`, `licence`, `judgement`, `rigour`, `defence`).
 - Lead Line 1 with slipped dates, missing owners, or the decision needed; skip conversational filler.
 - Keep bullet lines crisp, concrete, and dated (`YYYY-MM-DD`).
 - Avoid inflated corporate buzzwords, em dashes, or decorative emojis.

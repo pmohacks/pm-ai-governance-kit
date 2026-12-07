@@ -1,6 +1,6 @@
-# PM AI Governance Kit v2.2
+# PM AI Governance Kit v2.3
 
-A free, tool-agnostic folder structure and plain-English governance charter that turns any company-approved AI assistant into an organized, human-governed project workspace without writing software code.
+A free, tool-agnostic folder structure and plain-English governance charter that turns any AI assistant into an organised, human-governed project workspace without writing software code.
 
 When technical videos mention an "AI harness", they simply mean wrapping clean numbered folders, written rules, verification checklists, and human approval stops around an AI assistant so it stops guessing. On Day 1, you only use **7 starter files** (`START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 fake files in the Warehouse practice folder) and keep the rest tucked neatly in reserve.
 
@@ -8,28 +8,33 @@ When technical videos mention an "AI harness", they simply mean wrapping clean n
 
 ## Notice: Educational Templates Only (Provided "AS IS")
 
-This kit shares practical project management workflows and governance templates for educational use at **$0** under the MIT Licence (meaning you can copy, customize, and share it inside your organization for free). It is **not** legal advice, IT security certification, or compliance sign-off under ISO/IEC 42001, the EU AI Act, NIST AI RMF, or any government directive.
+This kit shares practical project management workflows and governance templates for educational use at **$0** under the MIT Licence (meaning you can copy, customise, and share it inside your organisation for free). It is **not** legal advice, IT security certification, or compliance sign-off under ISO/IEC 42001, the EU AI Act, NIST AI RMF, or any government directive.
 
-Before uploading real project files, complete the 5-minute, 7-question check in `01-governance/policy-check-before-you-start.md` so you stay compliant with employer policies and client non-disclosure agreements (NDAs). While waiting on IT, run every step risk-free inside the completely fictional `03-projects/sample-project-warehouse-upgrade/` practice folder.
+Before uploading real project files, complete the 5-minute, 7-question check in `01-governance/policy-check-before-you-start.md` so you stay compliant with employer policies and client non-disclosure agreements (NDAs). While waiting on IT or testing privately on your own personal accounts across 1 to 3 AI tools, run every step risk-free inside the completely fictional `03-projects/sample-project-warehouse-upgrade/` practice folder.
 
-> **Tip for `.md` files:** Every file ending in `.md` is plain text. On Windows open it in Notepad, on Mac open it in TextEdit, or upload `.md` files straight into your approved AI chat without converting anything.
+> **Tip for `.md` files:** Every file ending in `.md` is plain text. On Windows open it in Notepad, on Mac open it in TextEdit, or upload `.md` files straight into your AI Project or chat without converting anything.
 
 ---
 
-## Two Safe Ways to Start in Two Minutes
+## Three Ways to Start Without Pressure
 
-### Mode 1: Corporate Browser AI Chat (Most Project Managers)
-If your employer gives you an approved web chat window in your browser:
-1. Unzip `pm-ai-governance-kit.zip` anywhere on your computer (start with `00-OPEN-ME-FIRST.txt`).
-2. Attach those **7 starter files** (`START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 practice files from `03-projects/sample-project-warehouse-upgrade/`) into your approved work AI chat (note: web chats cannot save files back to your hard drive, so `START-HERE.md` instructs the AI to print finished drafts cleanly in chat for you to verify and save).
-3. Paste this exact Day-1 starter prompt:
-   > Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
+### Step 1: Test Privately First With Zero Work Risk (Optional)
+If workplace AI feels unfamiliar, test a personal account on one, two, or three AI tools using **only** the fake Warehouse practice files below (never real employer or client files on personal accounts).
 
-### Mode 2: Desktop AI App With Local Folder Access
+### Step 2: Create a Dedicated AI "Project" or Chat & Run Prompt 0 First
+Most AI tools let you create a **Project** (a persistent workspace inside the app). Upload those **7 starter files** (`START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 practice files from `03-projects/sample-project-warehouse-upgrade/`) once so every chat inside it keeps your rules and project context.
+
+Paste **Prompt 0** first to hear your AI explain the entire folder in plain English:
+> Review the files I attached from this starter folder and explain in plain English what each part does, what rules it sets, and how I should run the fake Warehouse practice project.
+
+Then paste **Prompt 1** to watch the safeguards run on the fake Warehouse notes and simulated vendor trick email:
+> Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
+
+### Desktop AI App With Local Folder Access (Approved Work Laptops)
 If your IT team approved a desktop AI assistant that works directly inside a local folder:
 1. Point your approved assistant strictly at the unzipped `pm-ai-governance-kit/` folder (never your entire computer drive).
 2. Keep web browsing and unapproved email/ticket plugins switched off during project work.
-3. Paste the exact same Day-1 starter prompt above (or use Prompt 2 from `START-HERE.md` after screening messy notes inside `00-drop-files-here/`).
+3. Paste Prompt 0 or Prompt 1 above (or Prompt 2 from `START-HERE.md` after screening messy notes inside `00-drop-files-here/`).
 
 *(Never point a company AI session at an external remote URL to fetch live rules dynamically. Local plain-text files keep your rules under your own eyes.)*
 
@@ -58,7 +63,7 @@ pm-ai-governance-kit/
 |   `-- incident-and-override-log.md
 |
 |-- 02-playbooks/                         <-- 7 repeatable plain-English project workflows
-|   |-- 01-organize-my-project-folder.md
+|   |-- 01-organise-my-project-folder.md
 |   |-- 02-meeting-notes-to-actions.md
 |   |-- 03-risk-log-check.md
 |   |-- 04-scope-change-impact-memo.md
@@ -78,7 +83,7 @@ pm-ai-governance-kit/
 
 ---
 
-## Standards & Research Background (Version 2.2)
+## Standards & Research Background (Version 2.3)
 
 For PMO directors, IT security leads, and compliance reviewers inspecting this folder, `06-research-and-standards/` documents how our practical PM habits voluntarily adapt concepts from **7 international frameworks** and **16 peer-reviewed studies, policy reports, and security audits** (never claiming formal certification or regulatory compliance by itself):
 - **PMI *The Standard for Artificial Intelligence in Portfolio, Program, and Project Management* (9 June 2026):** translates its 8 guiding principles and 5 performance domains into project habits.

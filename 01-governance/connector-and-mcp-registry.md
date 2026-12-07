@@ -10,7 +10,7 @@ Rule: **No connector, browser web-fetch plugin, Model Context Protocol (MCP) ser
 
 | Name & Pinned Commit / Version | Type | Publisher / Verification Status | IT / InfoSec Approved? | Permission Scope | Untrusted Content Exposure? | Lethal Trifecta Check | Kill-Switch / Revoke Owner | Review Date |
 |---|---|---|---|---|---|---|---|---|
-| `pm-ai-governance-kit` (v2.2) | Local Folder + Plain `.md` Playbooks | PMO Hacks (Plain-text verified locally) | Local policy checked | Local files only (zero external write/web) | Only files placed in `00-drop-files-here/` (read-only) | **PASS** (Zero external outbound path) | `[PM_LEAD]` (Close/detach folder) | `YYYY-MM-DD` |
+| `pm-ai-governance-kit` (v2.3) | Local Folder + Plain `.md` Playbooks | PMO Hacks (Plain-text verified locally) | Local policy checked | Local files only (zero external write/web) | Only files placed in `00-drop-files-here/` (read-only) | **PASS** (Zero external outbound path) | `[PM_LEAD]` (Close/detach folder) | `YYYY-MM-DD` |
 | Example: OpenAlex / Crossref Community MCP | Read-Only Research MCP (Separate Clean Session Only) | **Unverified third-party community repository** (Requires IT code review & commit-SHA pin) | `[Pending IT]` | Read-only public literature lookup only | Public abstracts only (treated strictly as untrusted data) | **PASS ONLY IF ISOLATED** (Zero private project data in same session) | `[IT_ADMIN]` | `YYYY-MM-DD` |
 | Example: Live Email / Chat / Tracker Write Connector OR Unscoped Web Browse | Outbound / Web Exfiltration Channel | - | **NO (Blocked)** | Read + Write / External URL Fetch | High | **FAIL** (Completes Lethal Trifecta) | Disabled by Charter Sec. 9 | - |
 

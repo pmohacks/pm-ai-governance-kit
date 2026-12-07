@@ -8,7 +8,7 @@
 Fix a mistake once in conversation. Lock the fix in plain text so future sessions inherit your standard automatically. *(Note: Per `AI-GOVERNANCE.md` Section 7, `AI-GOVERNANCE.md` and `START-HERE.md` stay human-edited only to protect against indirect prompt poisoning; the AI drafts the exact lines for you to paste manually.)*
 
 ## Step 1: Describe the Gap in Plain English
-Tell your AI assistant what bothered you about a draft, or name a recurring task you want standardized. Examples:
+Tell your AI assistant what bothered you about a draft, or name a recurring task you want standardised. Examples:
 - *"Always start risk log checks on Line 1 with slipped dates and cite exact spreadsheet row IDs."*
 - *"Draft a new playbook file for onboarding a new external vendor without skipping Infosec sign-off."*
 

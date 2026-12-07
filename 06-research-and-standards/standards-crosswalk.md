@@ -13,14 +13,14 @@
 4. **People and Culture:** `00-OPEN-ME-FIRST.txt`, `START-HERE.md`, and `GLOSSARY-PLAIN-ENGLISH.md` onboard non-technical PMs calmly in plain English.
 5. **Ethics and Professional Responsibility:** Sec. 2 (NDA boundary & Tier 4 bans) + Sec. 4 (`[OWNER MISSING]`) forbid fabricated metrics or hidden automation.
 6. **Stakeholder Engagement:** `04-drafts-for-human-review/` staging ensures sponsor communications remain verified by named humans.
-7. **Optimization and Innovation:** `02-playbooks/01..05` eliminate repetitive administrative friction while protecting core delivery judgement.
+7. **Optimisation and Innovation:** `02-playbooks/01..05` eliminate repetitive administrative friction while protecting core delivery judgement.
 8. **Data Quality:** `01-governance/project-ai-system-card.md` Data Provenance Sheet & exact row citations (`02-raid-log.csv`) prevent stale or mixed numbers.
 
 **All 5 Performance Domains:**
 1. **Stakeholder Expectations:** Explicit sign-off gates (`decision-rights-raci.md`) and clear disclosure boundaries (`project-ai-system-card.md`).
 2. **Scope:** Baseline Phase 1 boundaries protected by `01-charter-summary.md` and `02-playbooks/04-scope-change-impact-memo.md`.
 3. **Architecture and Design for Quality and Reliability:** Modular `00` to `06` separation, read-only Charter integrity (`AI-GOVERNANCE.md` Sec. 7), and broken Lethal Trifecta architecture (Sec. 9).
-4. **Strategy Execution:** Prioritized risk log diffs (`Playbook 03`) and measurable decision logs (`04-decision-log.md`).
+4. **Strategy Execution:** Prioritised risk log diffs (`Playbook 03`) and measurable decision logs (`04-decision-log.md`).
 5. **Risk and Uncertainty:** Proactive customs/blocker escalation, simulated injection drills (`05-vendor-email-untrusted-test.md`), and Sec. 11 disengagement fallback.
 
 ---

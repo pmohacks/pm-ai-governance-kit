@@ -1,6 +1,6 @@
 # 00 Drop Files Here (Inbox Staging Zone)
 
-Put pre-screened meeting transcripts, raw notes, spreadsheet exports, or email text here before asking your AI assistant to organize them.
+Put pre-screened meeting transcripts, raw notes, spreadsheet exports, or email text here before asking your AI assistant to organise them.
 
 ## Rules for This Folder
 1. **Screen secrets out BEFORE dropping files here:** Never place passwords, API keys, HR/payroll records, or unapproved client NDA documents inside `00-drop-files-here/` (once an AI reads this folder, uploads may enter enterprise session logs). Confirm workplace and client rules first via `01-governance/policy-check-before-you-start.md`.

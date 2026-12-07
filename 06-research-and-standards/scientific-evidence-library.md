@@ -71,7 +71,7 @@ Every guardrail in `pm-ai-governance-kit` addresses a documented failure pattern
     - *Kit safeguard:* `AI-GOVERNANCE.md` Sec. 9 and Gate 4 of `02-playbooks/06-vet-a-connector-mcp-or-skill.md`.
 
 15. **Errico, H., & Ngiam, J. (2025). "Securing the Model Context Protocol (MCP): Risks, Controls, and Governance." `arXiv:2511.20920`. `[Preprint]`**
-    - *Key finding:* Categorizes MCP threat vectors (content injection, supply-chain tampering, and privilege escalation) and outlines defence layers spanning per-user authentication, provenance verification, sandboxing, inline checks, and central registries.
+    - *Key finding:* Categorises MCP threat vectors (content injection, supply-chain tampering, and privilege escalation) and outlines defence layers spanning per-user authentication, provenance verification, sandboxing, inline checks, and central registries.
     - *Kit safeguard:* Shapes `01-governance/connector-and-mcp-registry.md` and `02-playbooks/06-vet-a-connector-mcp-or-skill.md`.
 
 16. **Snyk Security Labs (2026). "ToxicSkills: Malicious AI Agent Skills Investigation" (February 2026, `3,984` public skills audited). `[Industry Security Audit | snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/]`**

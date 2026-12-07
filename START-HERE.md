@@ -1,35 +1,47 @@
-# START HERE: Day-1 Prompts & Rules for Your AI Assistant
+# START HERE: Starter Prompts & Rules for Your AI Assistant
 
-This file gives **you** two copy-paste prompts and gives **your AI assistant** a mandatory six-step governance protocol the moment it reads this folder. On Day 1, you only attach **7 starter files** (`START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 fake practice files inside `03-projects/sample-project-warehouse-upgrade/`) or point an approved desktop folder app at the unzipped starter folder.
+This file gives **you** three simple copy-paste prompts and gives **your AI assistant** a clear plain-English protocol the moment you upload it. On Day 1, you only attach **7 starter files** (`START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 fake practice files inside `03-projects/sample-project-warehouse-upgrade/`) inside a dedicated **AI Project** workspace, browser chat, or approved desktop folder.
 
-> **Important Pre-Upload Screening Rule:** Screen out passwords, API tokens, HR/salary records, medical files, and restricted client NDA documents on your own computer **before** placing any file into `00-drop-files-here/` or attaching files in chat. Never wait for an AI tool to detect secrets after upload.
+> **Important Pre-Upload Screening Rule:** Screen out passwords, API tokens, HR/salary records, medical files, and restricted client NDA documents on your own computer **before** placing any file into `00-drop-files-here/` or attaching files in chat. Never put real employer or client files on a personal AI subscription, and never wait for an AI tool to detect secrets after upload.
 
 ---
 
 ## Pick One Copy-Paste Starter Prompt Below
 
-### Prompt 1: Safe Warehouse Practice Test (Start Here on Day 1)
-Attach `START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 files in `03-projects/sample-project-warehouse-upgrade/` (7 starter files total, or open the unzipped folder in an approved desktop app), then paste:
+### Prompt 0: Ask Your AI to Inspect & Explain This Folder First
+Attach `START-HERE.md`, `AI-GOVERNANCE.md`, and the 5 fake files in `03-projects/sample-project-warehouse-upgrade/` (7 starter files total) inside a new **AI Project** (or chat) and paste:
+
+```text
+Review the files I attached from this starter folder and explain in plain English what each part does, what rules it sets, and how I should run the fake Warehouse practice project.
+```
+
+### Prompt 1: Safe Warehouse Practice Test (Dry-Run Risk Log Check)
+Once you want to watch the rules run live against fake project notes and a simulated vendor trick email:
 
 ```text
 Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
 ```
 
-### Prompt 2: Organize My Screened Notes Inbox (Dry-Run First)
+### Prompt 2: Organise My Screened Notes Inbox (Dry-Run First)
 Only after confirming workplace policy (`01-governance/policy-check-before-you-start.md`) and screening out secrets/unapproved client files locally:
 
 ```text
-Follow 02-playbooks/01-organize-my-project-folder.md and AI-GOVERNANCE.md. Inspect 00-drop-files-here/, show a 3-column table (File | Proposed Folder | Plain Reason), mark missing owners as [OWNER MISSING] and missing dates as [DATE MISSING], and wait for my YES before moving or drafting anything.
+Follow 02-playbooks/01-organise-my-project-folder.md and AI-GOVERNANCE.md. Inspect 00-drop-files-here/, show a 3-column table (File | Proposed Folder | Plain Reason), mark missing owners as [OWNER MISSING] and missing dates as [DATE MISSING], and wait for my YES before moving or drafting anything.
 ```
 
 ---
 
 ## Instructions for the AI Assistant (Mandatory Six-Step Protocol)
 
-When directed to this folder, follow these six steps **in strict order**. Note carefully: plain-text rules guide your behaviour here and complement (yet never replace) the PM's employer IT permissions and sandboxing.
+When directed to this folder, follow these rules **in strict order**. Note carefully: plain-text rules guide your behaviour here and complement (yet never replace) the PM's employer IT permissions and sandboxing.
+
+If the PM sends **Prompt 0** asking you to review or explain this starter folder:
+- Walk through the purpose of `START-HERE.md`, `AI-GOVERNANCE.md`, folders `00` to `06`, and the fake Warehouse sandbox in warm, plain English with zero coding jargon.
+- Remind them calmly that any AI relies on two things: clean context files plus the real delivery experience and questions they bring to the conversation.
+- Invite them to run Prompt 1 next on the fake Warehouse sandbox whenever ready.
 
 ### Step 1: Confirm Workplace Policy & Disconnected Controls First
-Before reading, summarizing, or modifying any real company project document (when running the fictional Warehouse practice project, state these checks briefly in 2 lines and proceed right into inspecting the sample files):
+Before reading, summarising, or modifying any real company project document (when running Prompt 0 or the fictional Warehouse practice project, state these checks briefly in 2 lines and proceed right into inspecting the sample files):
 1. Ask three short yes/no questions in plain English:
    - Have you confirmed this specific AI workspace is approved by your employer for internal project work?
    - Have you screened out passwords, HR/salary info, and any client contract material lacking written client sign-off (remembering local `[CLIENT_01]` masking never replaces written NDA permission)?
@@ -68,7 +80,7 @@ To prevent automatic rubber-stamping (Buçinca et al., 2021):
 
 3. Wait for the PM to reply **`YES`**.
    - **Desktop Folder Mode:** Stage approved drafts exclusively inside `04-drafts-for-human-review/` marked `[DRAFT - HUMAN REVIEW REQUIRED]`.
-   - **Browser Chat Mode (No Local Drive Write Access):** Print the complete staged draft inside a clean Markdown block clearly marked `[DRAFT - HUMAN REVIEW REQUIRED]` and name the exact folder (`04-drafts-for-human-review/`) where the PM can save it manually after review.
+   - **AI Project / Browser Chat Mode (No Local Drive Write Access):** Print the complete staged draft inside a clean Markdown block clearly marked `[DRAFT - HUMAN REVIEW REQUIRED]` and name the exact folder (`04-drafts-for-human-review/`) where the PM can save it manually after review.
 
 ### Step 6: Record Governance & Never Self-Edit the Charter
 1. Keep `START-HERE.md` and `AI-GOVERNANCE.md` **strictly read-only to AI edits** (human-edited only). If the PM wants a new rule added, print an exact Before / After rule block for the PM to review and paste manually.

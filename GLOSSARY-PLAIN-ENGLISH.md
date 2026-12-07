@@ -46,7 +46,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 **Plain meaning:** Keeping drafting local while blocking file moves, risk closures, and external sends behind explicit human inspection and a written `YES`.
 **PM equivalent:** Change-Control Board sign-off before touching the baseline.
 
-### 10. Redaction & Pseudonymization (`[CLIENT_01]`)
+### 10. Redaction & Pseudonymisation (`[CLIENT_01]`)
 **Plain meaning:** Replacing real customer or staff names on your computer with neutral codes (`[CLIENT_01]`, `[VENDOR_A]`) before sharing text. Useful for limiting exposure, **never** a legal substitute for written client NDA sign-off.
 **PM equivalent:** Removing company logos before an internal lessons-learned session.
 
@@ -63,7 +63,7 @@ Technical blogs and videos throw around heavy engineering vocabulary for basic o
 ## Part 3: Connectors & Risk Terms
 
 ### 13. Connectors & MCP (Model Context Protocol)
-**Plain meaning:** Standardized plugs letting an AI read or update external drives, calendars, issue trackers, or research indexes. Convenient later, high-risk early: start with zero external write connectors and inspect every integration with IT first.
+**Plain meaning:** Standardised plugs letting an AI read or update external drives, calendars, issue trackers, or research indexes. Convenient later, high-risk early: start with zero external write connectors and inspect every integration with IT first.
 **PM equivalent:** An API bridge into live company systems requiring IT permission and read-only limits.
 
 ### 14. Custom Skills (`SKILL.md`)
