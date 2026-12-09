@@ -1,6 +1,6 @@
 # AI Incident, Override & Near-Miss Log
 
-**Voluntary alignment:** Single-project log adapted from ISO/IEC 42001 Clause 10 (Continual Improvement), NIST AI RMF `MANAGE 2.4` & `MEASURE 2.4`, and voluntary EU AI Act Article 14 human-oversight override documentation concepts. Recording caught mistakes never implies formal legal compliance or certification.
+**Voluntary alignment:** Single-project log capturing human overrides, guessed facts caught in review, and simulated prompt-injection alerts (full ISO, NIST, and EU AI Act mappings sit in `06-research-and-standards/standards-crosswalk.md`). Recording caught mistakes never implies formal legal compliance or certification.
 
 Logging caught mistakes, rejected drafts, and simulated prompt-injection flags demonstrates your governance workflow actually intercepts errors rather than accepting output unchecked.
 
