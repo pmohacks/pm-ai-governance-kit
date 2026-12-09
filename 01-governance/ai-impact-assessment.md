@@ -26,7 +26,7 @@ Complete this three-minute scoring sheet before connecting AI to a real project 
 |---|---|---|
 | **Total 4 to 6 (Max score <= 2)** | **Level I (Low Impact)** | Confirm approved workplace tool + basic human read-through before use. |
 | **Total 7 to 9 (Max score <= 3)** | **Level II (Moderate Impact)** | Level I controls + `project-context.md` + `project-ai-system-card.md` + `04-drafts-for-human-review/` staging + explicit human `YES` on file moves. |
-| **Total 10 to 12 (Max score <= 3)** | **Level III (High Impact)** | Level II controls + written client approval & local pseudonymisation (`[CLIENT_01]`) + two-step cognitive forcing check (`START-HERE.md` Step 5) + peer review by a second lead before sponsor release + quarterly audit of `ai-change-log.md`. |
+| **Total 10 to 12 (Max score <= 3)** | **Level III (High Impact)** | Level II controls + written client approval & local placeholder masking (`[CLIENT_01]`) + mandatory human priority check (`START-HERE.md` Step 5) + peer review by a second lead before sponsor release + quarterly audit of `ai-change-log.md`. |
 | **Any single factor = 4 OR Total 13 to 16** | **Level IV (STOP / Escalate)** | **Stop.** Do not run in a self-serve project workspace. Remove prohibited Tier 4 data or disable external write/web tools first, or escalate to InfoSec, Privacy, and Legal for formal governance review under your organisation's internal policy. |
 
 ---

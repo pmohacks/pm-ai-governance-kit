@@ -1,24 +1,25 @@
 START WITH THIS FILE (READ ME FIRST IN NOTEPAD OR TEXTEDIT)
 ================================================================
 
-Welcome to the PM AI Governance Starter Kit (v2.3).
+Welcome to the PM AI Governance & IT Safety Pack (v2.4, 34 files).
 Nothing here requires coding or terminal commands.
 
-You only use SEVEN STARTER FILES on Day 1:
+You only use EIGHT STARTER FILES on Day 1:
   1. START-HERE.md
   2. AI-GOVERNANCE.md
-  3-7. The 5 practice files inside 03-projects/sample-project-warehouse-upgrade/ (100% fake data)
+  3-8. All 6 practice files inside 03-projects/sample-project-warehouse-upgrade/
+       (100% fake data, including the prior-week comparison CSV and trick vendor email)
 
 HOW TO TRY THIS WITH ZERO PRESSURE
-1. TEST ON YOUR OWN TIME FIRST (OPTIONAL): If you want to compare tools calmly, you can test a personal subscription on one, two, or three AI apps using strictly the 100% fake Warehouse files below (never real company data on personal tools).
-2. CREATE A "PROJECT" IN YOUR AI (OR OPEN A NEW CHAT): Most AI tools let you create a reusable Project folder right inside the app. Attach these 7 starter files once so every conversation inside that Project keeps your rules and context.
+1. TEST ON A $0 FREE PERSONAL ACCOUNT FIRST (OPTIONAL): You can practise privately on a $0 free personal AI account (or personal subscription if you prefer) strictly using our 100% fake Warehouse files below. Never upload real employer or client files to a personal account, even with names swapped.
+2. CREATE A "PROJECT" IN YOUR AI (OR OPEN A NEW CHAT): Most AI tools let you create a reusable Project folder right inside the app. Attach these 8 starter files once so every conversation inside that Project keeps your rules and context.
 3. RUN PROMPT 0 FIRST TO SEE HOW IT WORKS:
 
    Review the files I attached from this starter folder and explain in plain English what each part does, what rules it sets, and how I should run the fake Warehouse practice project.
 
 4. THEN RUN PROMPT 1 (WAREHOUSE SANDBOX RISK LOG CHECK):
 
-   Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on 03-projects/sample-project-warehouse-upgrade/ (including 05-vendor-email-untrusted-test.md) before drafting anything.
+   Read START-HERE.md and AI-GOVERNANCE.md first. Confirm you follow these rules, then run a dry-run risk log check on the attached Warehouse Upgrade practice files (comparing the current risk log against the prior-week snapshot and checking the vendor email) before drafting anything.
 
 HOW TO OPEN .md FILES ON WINDOWS OR MAC
 - Files ending in .md are plain text files.
@@ -27,7 +28,7 @@ HOW TO OPEN .md FILES ON WINDOWS OR MAC
 - You NEVER need to rename .md files before uploading them to your AI.
 
 BEFORE UPLOADING ANY REAL COMPANY FILE
-- Open 01-governance/policy-check-before-you-start.md and confirm your employer AI rules and client contracts allow this tool.
+- Open 01-governance/policy-check-before-you-start.md and confirm your employer AI rules and client contracts allow the work tool you choose (placeholder masking is an extra defence layer, never a replacement for written client permission).
 - Desktop folder users: point your approved desktop AI strictly inside this single unzipped folder (never your whole hard drive).
 - NEVER paste an external web link into your work AI session to fetch governance rules remotely. Always keep rules inside local plain-text files you control.
 

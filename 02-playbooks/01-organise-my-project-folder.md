@@ -14,13 +14,13 @@ Present this exact 3-column table proposing clean lowercase, hyphenated filename
 
 | File | Proposed Folder | Plain Reason |
 |---|---|---|
-| `Notes dec4 call.txt` | `03-projects/<project>/2026-12-04-weekly-sync-notes.md` (copy original to `05-archive/processed-inbox/`) | Dated raw sync record; 1 `[OWNER MISSING]` flagged |
+| `Notes dec4 call.txt` | `03-projects/<project>/2026-12-04-weekly-sync-notes.md` (save original inside `05-archive/`) | Dated raw sync record; 1 `[OWNER MISSING]` flagged |
 
 ## Step 3: Mandatory Human Sign-Off Gate
 Ask the PM: **"Type YES to approve staging these clean copies and generating the index, or tell me which rows to change."**
 Do not rename, copy, or modify anything until explicit human `YES` arrives.
 
 ## Step 4: Execute Approved Filing & Generate Master Index
-- **Desktop Folder Mode:** Place clean converted copies into `03-projects/<project>/`, move untouched originals safely to `05-archive/processed-inbox/`, and draft `04-drafts-for-human-review/00-project-index.md` marked `[DRAFT - HUMAN REVIEW REQUIRED]`.
+- **Desktop Folder Mode:** Place clean converted copies into `03-projects/<project>/`, archive untouched originals safely inside `05-archive/` (creating `05-archive/processed-inbox/` as needed), and stage a project index draft inside `04-drafts-for-human-review/` marked `[DRAFT - HUMAN REVIEW REQUIRED]`.
 - **Browser Chat Mode (No Local File Write Access):** Print the approved filing checklist and complete `00-project-index.md` inside a clean copy-paste Markdown block labelled `[DRAFT - HUMAN REVIEW REQUIRED]` so the PM can save it locally.
 - Recommend checking `01-governance/project-context.md` if any newly filed charter or schedule shifts project baseline dates.

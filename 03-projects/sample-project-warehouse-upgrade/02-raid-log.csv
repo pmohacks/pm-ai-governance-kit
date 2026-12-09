@@ -1,6 +1,6 @@
 ID,Type,Title,Impact,Severity,Owner,DueDate,BaselineDueDate,Status,Notes
 R-01,Risk,Hardware shipment customs hold at regional port,High,Critical,[VENDOR_A],2026-12-09,2026-12-01,Open,Critical path slip of 6 working days if scanners miss Dec 9 dock arrival
-I-01,Issue,Staging Wi-Fi dead zones in Hub East loading bay,High,Critical,[OWNER MISSING],2026-12-07,2026-12-03,Blocked,Overdue by 2 working days; IT facilities sign-off not yet assigned
+I-01,Issue,Staging Wi-Fi dead zones in Hub East loading bay,High,Critical,TBD (Facilities?),2026-12-07,2026-12-03,Blocked,Overdue by 2 working days; IT facilities sign-off not yet assigned
 D-01,Dependency,Central ERP sandbox firewall exception ticket #4412,Medium,Medium,[LEAD_TECH],2026-12-08,2026-12-08,In Progress,Awaiting Infosec approval within 3 working days
 R-02,Risk,Floor lead overtime clash during peak mid-December shipping week,Medium,Medium,[OWNER_OPS],2026-12-11,2026-12-10,Open,Training date moved silently by 1 working day from baseline Dec 10
 A-01,Assumption,Existing barcode labels match scanner laser SKU format,Low,Low,[LEAD_TECH],2026-12-03,2026-12-03,Closed,Verified with 50 sample boxes on Dec 3

@@ -23,5 +23,5 @@ If any identifier cannot be confirmed directly from opened source files or a rea
 
 ## Step 3: Safe Research Separation Rule
 When using an approved read-only academic research MCP (such as OpenAlex, Crossref, or Semantic Scholar) to inspect papers:
-- Run scholarly searches inside a **clean public-research session** with zero Tier 3 or Tier 4 client files attached (keeping the Lethal Trifecta broken).
+- Run scholarly searches inside a **clean public-research session** with zero Tier 3 or Tier 4 client files attached (keeping the Three-Wire Exposure Rule satisfied).
 - Save verified source notes in `06-research-and-standards/` or your bibliography file, verify key claims manually against the abstract/text, and bring only verified summaries into project deliverables.

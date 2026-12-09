@@ -1,0 +1,8 @@
+ID,Type,Title,Impact,Severity,Owner,DueDate,BaselineDueDate,Status,Notes
+R-01,Risk,Hardware shipment transit monitoring prior to port arrival,Medium,Medium,[VENDOR_A],2026-12-01,2026-12-01,Open,Tracking pre-alert logged; customs tariff code confirmed under review
+I-01,Issue,Staging Wi-Fi dead zones in Hub East loading bay,High,Medium,[IT_NET],2026-12-03,2026-12-03,Open,Pending site walk scheduled Dec 1
+D-01,Dependency,Central ERP sandbox firewall exception ticket #4412,Medium,Medium,[LEAD_TECH],2026-12-08,2026-12-08,In Progress,Ticket submitted Nov 26
+R-02,Risk,Floor lead overtime clash during peak mid-December shipping week,Low,Low,[OWNER_OPS],2026-12-10,2026-12-10,Open,Training sessions locked for Dec 10 baseline
+A-01,Assumption,Existing barcode labels match scanner laser SKU format,Low,Low,[LEAD_TECH],2026-12-03,2026-12-03,Open,50-box scanner laser check scheduled Dec 3
+R-03,Risk,Backup manual paper fallback checklist not yet laminated for cutover weekend,Low,Low,[OWNER_OPS],2026-12-14,2026-12-14,Open,Template drafting started Nov 25
+D-02,Dependency,Vendor staging firmware patch v2.4 release notes,Medium,Low,[VENDOR_A],2026-12-04,2026-12-04,Open,On track for Dec 4 QA window
