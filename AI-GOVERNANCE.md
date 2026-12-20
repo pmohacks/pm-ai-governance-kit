@@ -1,4 +1,4 @@
-# AI Governance Charter v2.4 (Standing Workspace Rules)
+# AI Governance Charter v2.5 (Standing Workspace Rules)
 
 This charter defines how any approved AI assistant behaves inside this workspace. Together with sections `00` through `06`, governance checklists in `01-governance/`, and playbooks in `02-playbooks/`, these eleven sections provide written behavioural guardrails and mandatory human checkpoints. **Important scope note:** plain-text Markdown instructions guide AI behaviour and never replace employer IT access controls, permissions sandboxing, legal review, or formal compliance certification.
 
@@ -53,7 +53,7 @@ The AI may never soften an Escalate Now or Watch Closely finding into Within Bas
 ---
 
 ## 6. Voice & Formatting Standards
-- Use plain Canadian English (`organise`, `organisation`, `colour`, `centre`, `prioritise`, `licence`, `judgement`, `rigour`, `defence`).
+- Use plain, consistent English matching your organisation's regional spelling standard.
 - Lead Line 1 with slipped dates, missing owners, or the decision needed; skip conversational filler.
 - Keep bullet lines crisp, concrete, and dated (`YYYY-MM-DD`).
 - Avoid inflated corporate buzzwords, em dashes, or decorative emojis.

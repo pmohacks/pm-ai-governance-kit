@@ -1,7 +1,7 @@
 START WITH THIS FILE (READ ME FIRST IN NOTEPAD OR TEXTEDIT)
 ================================================================
 
-Welcome to the PM AI Governance & IT Safety Pack (v2.4, 34 files).
+Welcome to the PMO AI Governance & IT Safety Pack (v2.5, 34 files).
 Nothing here requires coding or terminal commands.
 
 You only use EIGHT STARTER FILES on Day 1:

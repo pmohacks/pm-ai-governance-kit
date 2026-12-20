@@ -1,6 +1,6 @@
 # Foundational Research, Audits & Security Evidence Library (16 Sources)
 
-Every guardrail in `pm-ai-governance-kit` addresses a documented failure pattern across human factors engineering, human-computer interaction, project science, and security research. To follow our own `02-playbooks/07-verified-research-and-citations.md` standard honestly, every source below explicitly labels its **publication tier** (peer-reviewed paper, working paper, policy report, industry audit, security analysis, or preprint) alongside its verified identifier.
+Every guardrail in `pmo-ai-governance-kit` addresses a documented failure pattern across human factors engineering, human-computer interaction, project science, and security research. To follow our own `02-playbooks/07-verified-research-and-citations.md` standard honestly, every source below explicitly labels its **publication tier** (peer-reviewed paper, working paper, policy report, industry audit, security analysis, or preprint) alongside its verified identifier.
 
 ---
 

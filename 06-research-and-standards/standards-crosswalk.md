@@ -1,6 +1,6 @@
 # Global AI Governance Standards Crosswalk (7 Frameworks Adapted to Kit Controls)
 
-> **Non-Certification & Voluntary Adaptation Notice:** Every rule inside `pm-ai-governance-kit` translates concepts from authoritative governance frameworks into lightweight project management habits. Using this folder **never** confers formal ISO/IEC 42001 certification, EU AI Act regulatory conformity, NIST RMF attestation, or legal sign-off. Formal legal and compliance determinations remain with your employer's Legal, Privacy, and InfoSec teams.
+> **Non-Certification & Voluntary Adaptation Notice:** Every rule inside `pmo-ai-governance-kit` translates concepts from authoritative governance frameworks into lightweight project management habits. Using this folder **never** confers formal ISO/IEC 42001 certification, EU AI Act regulatory conformity, NIST RMF attestation, or legal sign-off. Formal legal and compliance determinations remain with your employer's Legal, Privacy, and InfoSec teams.
 
 ---
 

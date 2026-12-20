@@ -1,4 +1,4 @@
-# PM AI Governance & IT Safety Pack (v2.4, 34 Files)
+# PMO AI Governance & IT Safety Pack (v2.5, 34 Files)
 
 A free, tool-agnostic folder structure and plain-English governance pack designed for PMO directors, IT security reviews, and cautious project managers who want structured human sign-off gates without writing software code. *(Looking for everyday Excel and Word project templates first? Grab our main Everyday AI Starter Folder at `https://pmohacks.com/templates/ai-starter-folder/`.)*
 
@@ -30,7 +30,7 @@ Then paste **Prompt 1** to watch the risk log comparison and hidden-comment chec
 
 ### Desktop AI App With Local Folder Access (Approved Work Laptops)
 If your IT team approved a desktop AI assistant that works directly inside a local folder:
-1. Point your approved assistant strictly inside the single unzipped `pm-ai-governance-kit/` folder (never your entire computer drive).
+1. Point your approved assistant strictly inside the single unzipped `pmo-ai-governance-kit/` folder (never your entire computer drive).
 2. Keep web browsing and unapproved email/ticket plugins switched off during project work.
 3. Paste Prompt 0 or Prompt 1 above (or Prompt 2 from `START-HERE.md` after screening messy notes inside `00-drop-files-here/`).
 
@@ -41,7 +41,7 @@ If your IT team approved a desktop AI assistant that works directly inside a loc
 ## Complete Folder Map (34 Files Across 8 Sections)
 
 ```text
-pm-ai-governance-kit/
+pmo-ai-governance-kit/
 |-- 00-OPEN-ME-FIRST.txt                  <-- Plain-text Day-1 orientation (opens in Notepad/TextEdit)
 |-- START-HERE.md                         <-- Exact starter prompts & Sandbox vs Live AI protocol
 |-- AI-GOVERNANCE.md                      <-- 11-section standing charter & human approval boundaries

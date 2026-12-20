@@ -1,6 +1,6 @@
 # Open-Source AI Governance Toolkits & Research Directory
 
-This directory lists open-source governance frameworks and community research connectors that complement `pm-ai-governance-kit` when an IT team evaluates enterprise scaling or verified citation workflows.
+This directory lists open-source governance frameworks and community research connectors that complement `pmo-ai-governance-kit` when an IT team evaluates enterprise scaling or verified citation workflows.
 
 ---
 

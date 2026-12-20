@@ -10,7 +10,7 @@ Rule: **No connector, browser web-fetch plug-in, Model Context Protocol server, 
 
 | Name & Pinned Version / Hash | Type | Publisher / Verification Status | IT / InfoSec Approved? | Permission Scope | Untrusted Content Exposure? | Three-Wire Check | Kill-Switch / Revoke Owner | Review Date |
 |---|---|---|---|---|---|---|---|---|
-| `pm-ai-governance-kit` (v2.4) | Local Folder + Plain `.md` Playbooks | PMO Hacks (Plain-text verified locally) | Local policy checked | Local files only (zero external write/web) | Only files placed in `00-drop-files-here/` (read-only) | **PASS** (Zero external outbound path) | `[PM_LEAD]` (Close/detach folder) | `YYYY-MM-DD` |
+| `pmo-ai-governance-kit` (v2.5) | Local Folder + Plain `.md` Playbooks | PMO Hacks (Plain-text verified locally) | Local policy checked | Local files only (zero external write/web) | Only files placed in `00-drop-files-here/` (read-only) | **PASS** (Zero external outbound path) | `[PM_LEAD]` (Close/detach folder) | `YYYY-MM-DD` |
 | Example: OpenAlex / Crossref Research Connector | Read-Only Research Connector (Separate Clean Session Only) | **Unverified third-party community repository** (Requires IT code review & pinned version) | `[Pending IT]` | Read-only public literature lookup only | Public abstracts only (treated strictly as untrusted data) | **PASS ONLY IF ISOLATED** (Zero private project data in same session) | `[IT_ADMIN]` | `YYYY-MM-DD` |
 | Example: Live Email / Chat / Tracker Write Connector OR Web Browse | Outbound / Web Channel | - | **NO (Blocked)** | Read + Write / External URL Fetch | High | **FAIL** (Connects all three wires) | Disabled by Charter Sec. 9 | - |
 
